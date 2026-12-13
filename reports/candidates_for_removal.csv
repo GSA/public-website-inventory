@@ -107,7 +107,7 @@ agency,bureau,initial_domain,reason
 ,,jblm.armymwr.com,Filter
 ,,jbmhh.armymwr.com,Filter
 ,,jfsc.ndu.edu,"Filter,Status Code"
-,,joaaccp.tva.com,Filter
+,,joaaccp.tva.com,"Filter,Redirect,Status Code"
 ,,joahsts.tva.com,"Filter,Redirect,Status Code"
 ,,jobs.tva.com,Filter
 ,,johnson.armymwr.com,"Filter,Redirect"
@@ -143,7 +143,7 @@ agency,bureau,initial_domain,reason
 ,,parks.armymwr.com,Filter
 ,,pb.tva.com,"Filter,Redirect,Status Code"
 ,,pe.usps.com,Filter
-,,pfsr.usps.com,Filter
+,,pfsr.usps.com,"Filter,Redirect"
 ,,picatinny.armymwr.com,Filter
 ,,pinebluff.armymwr.com,Filter
 ,,pinnacle.ndu.edu,"Filter,Status Code"
@@ -228,6 +228,7 @@ agency,bureau,initial_domain,reason
 .gov Administration,Infrastructure Commission,home.dotgov.gov,"Filter,Redirect"
 .gov Administration,Infrastructure Commission,monitor.dnsops.gov,Filter
 .gov Administration,Infrastructure Commission,nic.gov,Filter
+Access Board,,access-board.gov,Filter
 Access Board,,beta.access-board.gov,Filter
 Access Board,,ictbaseline.access-board.gov,Filter
 Administrative Conference of the United States,,acus.gov,Filter
@@ -314,7 +315,7 @@ Board of Governors of the Federal Reserve,The Financial and Banking Information 
 Central Intelligence Agency,,cia.gov,"Filter,Status Code"
 Central Intelligence Agency,,dave-oh.opensource.gov,Filter
 Central Intelligence Agency,,dave-rs.opensource.gov,Filter
-Central Intelligence Agency,,enterpriseregistration.opensource.gov,Status Code
+Central Intelligence Agency,,enterpriseregistration.opensource.gov,"Filter,Status Code"
 Central Intelligence Agency,,foia.ucia.gov,Filter
 Central Intelligence Agency,,geos.opensource.gov,Filter
 Central Intelligence Agency,,m.opensource.gov,Filter
@@ -355,7 +356,7 @@ Consumer Financial Protection Bureau,,consumerfinancial.gov,"Filter,Redirect"
 Consumer Financial Protection Bureau,,consumerfinancialprotectionbureau.gov,"Filter,Redirect"
 Consumer Financial Protection Bureau,,consumerprotectionbureau.gov,"Filter,Redirect"
 Consumer Financial Protection Bureau,,ctljss.cfpb.gov,"Filter,Status Code"
-Consumer Financial Protection Bureau,,data.consumerfinance.gov,Filter
+Consumer Financial Protection Bureau,,data.consumerfinance.gov,"Filter,Redirect"
 Consumer Financial Protection Bureau,,devvpn1.cfpb.gov,Filter
 Consumer Financial Protection Bureau,,devvpn2.cfpb.gov,Filter
 Consumer Financial Protection Bureau,,extvpn1.cfpb.gov,Filter
@@ -1311,7 +1312,7 @@ Department of Commerce,Bureau of Economic Analysis,tools.bea.gov,"Filter,Redirec
 Department of Commerce,Bureau of Industry and Security,ap.gov,"Filter,Redirect"
 Department of Commerce,Bureau of Industry and Security,iap.cwc.gov,Filter
 Department of Commerce,Bureau of Industry and Security,icts.gov,Filter
-Department of Commerce,Bureau of Industry and Security,oicts.bis.gov,"Filter,Redirect"
+Department of Commerce,Bureau of Industry and Security,oicts.bis.gov,Filter
 Department of Commerce,Bureau of the Census,accelerate.census.gov,Filter
 Department of Commerce,Bureau of the Census,ai-toolkit.xd.gov,Filter
 Department of Commerce,Bureau of the Census,author.alpha.cms.adsd.census.gov,Filter
@@ -1388,7 +1389,7 @@ Department of Commerce,International Trade Administration,aicenter.gov,"Filter,R
 Department of Commerce,International Trade Administration,aiexports.gov,"Filter,Redirect"
 Department of Commerce,International Trade Administration,api.trade.gov,"Filter,Redirect"
 Department of Commerce,International Trade Administration,blog.trade.gov,"Filter,Redirect"
-Department of Commerce,International Trade Administration,enterpriseregistration.trade.gov,Status Code
+Department of Commerce,International Trade Administration,enterpriseregistration.trade.gov,"Filter,Status Code"
 Department of Commerce,International Trade Administration,ngn.trade.gov,Filter
 Department of Commerce,International Trade Administration,ngntest.trade.gov,Filter
 Department of Commerce,International Trade Administration,otexa.trade.gov,Filter
@@ -1404,7 +1405,7 @@ Department of Commerce,International Trade Administration,tasefiling.gov,"Filter
 Department of Commerce,International Trade Administration,tpis.trade.gov,"Filter,Status Code"
 Department of Commerce,International Trade Administration,tpis1.trade.gov,"Filter,Status Code"
 Department of Commerce,International Trade Administration,tpis2.trade.gov,Filter
-Department of Commerce,International Trade Administration,travel.trade.gov,Status Code
+Department of Commerce,International Trade Administration,travel.trade.gov,"Filter,Status Code"
 Department of Commerce,Minority Business Development Agency,archive.mbda.gov,"Filter,Status Code"
 Department of Commerce,Minority Business Development Agency,beta.mbda.gov,Filter
 Department of Commerce,Minority Business Development Agency,mbda-wb2.mbda.gov,Filter
@@ -1444,7 +1445,7 @@ Department of Commerce,National Institute of Standards and Technology,disasterhu
 Department of Commerce,National Institute of Standards and Technology,edison.gov,"Filter,Redirect"
 Department of Commerce,National Institute of Standards and Technology,escape.nist.gov,Filter
 Department of Commerce,National Institute of Standards and Technology,face.nist.gov,"Filter,Redirect"
-Department of Commerce,National Institute of Standards and Technology,fdcc.nist.gov,"Filter,Status Code"
+Department of Commerce,National Institute of Standards and Technology,fdcc.nist.gov,Filter
 Department of Commerce,National Institute of Standards and Technology,fedv6-deployment.antd.nist.gov,"Filter,Redirect"
 Department of Commerce,National Institute of Standards and Technology,fingerprint.nist.gov,"Filter,Redirect"
 Department of Commerce,National Institute of Standards and Technology,fire.nist.gov,"Filter,Redirect"
@@ -1696,7 +1697,7 @@ Department of Commerce,National Oceanic and Atmospheric Administration,csvs.rdc.
 Department of Commerce,National Oceanic and Atmospheric Administration,cwdrupal11.star1.nesdis.noaa.gov,Filter
 Department of Commerce,National Oceanic and Atmospheric Administration,cyberportal-east.ssmcnet.noaa.gov,Filter
 Department of Commerce,National Oceanic and Atmospheric Administration,cyberportal.csp.noaa.gov,Filter
-Department of Commerce,National Oceanic and Atmospheric Administration,dadds-dcs-api.data.nesdis.noaa.gov,Status Code
+Department of Commerce,National Oceanic and Atmospheric Administration,dadds-dcs-api.data.nesdis.noaa.gov,"Filter,Status Code"
 Department of Commerce,National Oceanic and Atmospheric Administration,dadds-dcs.data.nesdis.noaa.gov,Filter
 Department of Commerce,National Oceanic and Atmospheric Administration,darrp.nmfs.noaa.gov,Filter
 Department of Commerce,National Oceanic and Atmospheric Administration,data-alliance.noaa.gov,"Filter,Redirect"
@@ -1807,7 +1808,7 @@ Department of Commerce,National Oceanic and Atmospheric Administration,gateway.n
 Department of Commerce,National Oceanic and Atmospheric Administration,gc.noaa.gov,Filter
 Department of Commerce,National Oceanic and Atmospheric Administration,gcld.nmfs.noaa.gov,Filter
 Department of Commerce,National Oceanic and Atmospheric Administration,gis.ncdc.noaa.gov,"Filter,Redirect"
-Department of Commerce,National Oceanic and Atmospheric Administration,gis.ngdc.noaa.gov,"Filter,Redirect"
+Department of Commerce,National Oceanic and Atmospheric Administration,gis.ngdc.noaa.gov,Filter
 Department of Commerce,National Oceanic and Atmospheric Administration,gis.noaa.gov,"Filter,Redirect"
 Department of Commerce,National Oceanic and Atmospheric Administration,gis.nwc.nws.noaa.gov,Filter
 Department of Commerce,National Oceanic and Atmospheric Administration,gisc-washington-cprk.ncep.noaa.gov,Filter
@@ -1946,7 +1947,7 @@ Department of Commerce,National Oceanic and Atmospheric Administration,marsbo.rd
 Department of Commerce,National Oceanic and Atmospheric Administration,mastdev.nauticalcharts.noaa.gov,Filter
 Department of Commerce,National Oceanic and Atmospheric Administration,mdcms.orr.noaa.gov,"Filter,Redirect"
 Department of Commerce,National Oceanic and Atmospheric Administration,mdl.nws.noaa.gov,Filter
-Department of Commerce,National Oceanic and Atmospheric Administration,media.fisheries.noaa.gov,Status Code
+Department of Commerce,National Oceanic and Atmospheric Administration,media.fisheries.noaa.gov,"Filter,Status Code"
 Department of Commerce,National Oceanic and Atmospheric Administration,meetingregistration.noaa.gov,Filter
 Department of Commerce,National Oceanic and Atmospheric Administration,merrittnam.atdd.noaa.gov,Filter
 Department of Commerce,National Oceanic and Atmospheric Administration,mi.nefsc.noaa.gov,Filter
@@ -2232,6 +2233,7 @@ Department of Commerce,National Oceanic and Atmospheric Administration,uxsrto.re
 Department of Commerce,National Oceanic and Atmospheric Administration,verification.nws.noaa.gov,Filter
 Department of Commerce,National Oceanic and Atmospheric Administration,veritas.nws.noaa.gov,Filter
 Department of Commerce,National Oceanic and Atmospheric Administration,vhs.services.nesdis.noaa.gov,Filter
+Department of Commerce,National Oceanic and Atmospheric Administration,viewer-api.weather.noaa.gov,Filter
 Department of Commerce,National Oceanic and Atmospheric Administration,vlab-dev.noaa.gov,Redirect
 Department of Commerce,National Oceanic and Atmospheric Administration,vmsmaps.nmfs.noaa.gov,"Filter,Status Code"
 Department of Commerce,National Oceanic and Atmospheric Administration,volunteer.noaa.gov,Filter
@@ -2293,7 +2295,7 @@ Department of Commerce,National Telecommunications and Information Administratio
 Department of Commerce,National Telecommunications and Information Administration,st2.ntia.gov,Filter
 Department of Commerce,U.S. Patent and Trademark Office,10millionpatents.uspto.gov,Filter
 Department of Commerce,U.S. Patent and Trademark Office,account.uspto.gov,Filter
-Department of Commerce,U.S. Patent and Trademark Office,api.uspto.gov,Status Code
+Department of Commerce,U.S. Patent and Trademark Office,api.uspto.gov,"Filter,Status Code"
 Department of Commerce,U.S. Patent and Trademark Office,assignment-api.uspto.gov,Filter
 Department of Commerce,U.S. Patent and Trademark Office,assignmentcenter.uspto.gov,Filter
 Department of Commerce,U.S. Patent and Trademark Office,assignments.uspto.gov,Filter
@@ -2313,7 +2315,7 @@ Department of Commerce,U.S. Patent and Trademark Office,epas.uspto.gov,Filter
 Department of Commerce,U.S. Patent and Trademark Office,epfportal.uspto.gov,Filter
 Department of Commerce,U.S. Patent and Trademark Office,equiphq.uspto.gov,"Filter,Redirect"
 Department of Commerce,U.S. Patent and Trademark Office,etas.uspto.gov,Filter
-Department of Commerce,U.S. Patent and Trademark Office,eteas.uspto.gov,"Filter,Redirect"
+Department of Commerce,U.S. Patent and Trademark Office,eteas.uspto.gov,Filter
 Department of Commerce,U.S. Patent and Trademark Office,fees-dmz-alx1.uspto.gov,Filter
 Department of Commerce,U.S. Patent and Trademark Office,foiadocuments.uspto.gov,"Filter,Redirect"
 Department of Commerce,U.S. Patent and Trademark Office,fqt-tsdr.etc.uspto.gov,"Filter,Status Code"
@@ -2326,7 +2328,7 @@ Department of Commerce,U.S. Patent and Trademark Office,ipki.uspto.gov,Filter
 Department of Commerce,U.S. Patent and Trademark Office,legacy-assignments.uspto.gov,Filter
 Department of Commerce,U.S. Patent and Trademark Office,meetings-lab.etc.uspto.gov,Filter
 Department of Commerce,U.S. Patent and Trademark Office,ocsp.uspto.gov,Filter
-Department of Commerce,U.S. Patent and Trademark Office,passive.ttacts.uspto.gov,Status Code
+Department of Commerce,U.S. Patent and Trademark Office,passive.ttacts.uspto.gov,"Filter,Status Code"
 Department of Commerce,U.S. Patent and Trademark Office,patentcenter-dmz-alx1.uspto.gov,Filter
 Department of Commerce,U.S. Patent and Trademark Office,patentsgazette.uspto.gov,"Filter,Redirect"
 Department of Commerce,U.S. Patent and Trademark Office,patft.uspto.gov,Filter
@@ -2778,7 +2780,7 @@ Department of Defense,,hill.tricare.mil,"Filter,Status Code"
 Department of Defense,,hmms.mil,Filter
 Department of Defense,,holloman.tricare.mil,"Filter,Status Code"
 Department of Defense,,home.daas.dla.mil,Filter
-Department of Defense,,homes.mil,Filter
+Department of Defense,,homes.mil,"Filter,Status Code"
 Department of Defense,,hothcd1.tricare.mil,Filter
 Department of Defense,,hothcd3.health.mil,Filter
 Department of Defense,,hothcms.health.mil,Filter
@@ -4351,7 +4353,7 @@ Department of Defense,Army,mdwhome.mdw.army.mil,Filter
 Department of Defense,Army,me.ngb.army.mil,Filter
 Department of Defense,Army,medals.army.mil,"Filter,Redirect"
 Department of Defense,Army,medcoe.army.mil,Filter
-Department of Defense,Army,media.myafn.dodmedia.osd.mil,"Filter,Redirect"
+Department of Defense,Army,media.myafn.dodmedia.osd.mil,Filter
 Department of Defense,Army,medlinet.amedd.army.mil,"Filter,Status Code"
 Department of Defense,Army,medpros.mods.army.mil,"Filter,Status Code"
 Department of Defense,Army,mepcom.army.mil,Filter
@@ -5759,7 +5761,7 @@ Department of Education,Office of the Chief Information Officer,test.msix.ed.gov
 Department of Education,Office of the Chief Information Officer,test21apr.ed.gov,Filter
 Department of Education,Office of the Chief Information Officer,testbellaward.nationalblueribbonschools.ed.gov,Filter
 Department of Education,Office of the Chief Information Officer,testcape.nationalblueribbonschools.ed.gov,Filter
-Department of Education,Office of the Chief Information Officer,testfsaesb.ed.gov,Status Code
+Department of Education,Office of the Chief Information Officer,testfsaesb.ed.gov,"Filter,Status Code"
 Department of Education,Office of the Chief Information Officer,testgearup.ed.gov,Filter
 Department of Education,Office of the Chief Information Officer,testhepis.ed.gov,Filter
 Department of Education,Office of the Chief Information Officer,testliaison.nationalblueribbonschools.ed.gov,Filter
@@ -5771,7 +5773,7 @@ Department of Education,Office of the Chief Information Officer,tfa-auth.ed.gov,
 Department of Education,Office of the Chief Information Officer,tfaed.ed.gov,"Filter,Redirect"
 Department of Education,Office of the Chief Information Officer,title2.ed.gov,Filter
 Department of Education,Office of the Chief Information Officer,train21apr.ed.gov,Filter
-Department of Education,Office of the Chief Information Officer,training.msix.ed.gov,"Filter,Status Code"
+Department of Education,Office of the Chief Information Officer,training.msix.ed.gov,Filter
 Department of Education,Office of the Chief Information Officer,training2.msix.ed.gov,Filter
 Department of Education,Office of the Chief Information Officer,training3.msix.ed.gov,Filter
 Department of Education,Office of the Chief Information Officer,transfer.ies.ed.gov,Filter
@@ -5902,7 +5904,6 @@ Department of Energy,Argonne National Laboratory,foci.anl.gov,"Filter,Status Cod
 Department of Energy,Argonne National Laboratory,fortytwo.aps.anl.gov,Filter
 Department of Energy,Argonne National Laboratory,fs.anl.gov,"Filter,Status Code"
 Department of Energy,Argonne National Laboratory,ftp.mcs.anl.gov,Status Code
-Department of Energy,Argonne National Laboratory,gem.anl.gov,"Filter,Status Code"
 Department of Energy,Argonne National Laboratory,git-d.aps.anl.gov,Filter
 Department of Energy,Argonne National Laboratory,git.anl.gov,Filter
 Department of Energy,Argonne National Laboratory,git.aps.anl.gov,Filter
@@ -5983,7 +5984,7 @@ Department of Energy,Argonne National Laboratory,metagenomics.anl.gov,"Filter,Re
 Department of Energy,Argonne National Laboratory,metis.aps.anl.gov,Filter
 Department of Energy,Argonne National Laboratory,midas.anl.gov,"Filter,Status Code"
 Department of Energy,Argonne National Laboratory,midas.dis.anl.gov,Filter
-Department of Energy,Argonne National Laboratory,midasweights.gss.anl.gov,"Filter,Status Code"
+Department of Energy,Argonne National Laboratory,midasweights.gss.anl.gov,Filter
 Department of Energy,Argonne National Laboratory,millenia.cars.aps.anl.gov,Filter
 Department of Energy,Argonne National Laboratory,minedatabase.mcs.anl.gov,"Filter,Status Code"
 Department of Energy,Argonne National Laboratory,mo99.ne.anl.gov,"Filter,Status Code"
@@ -6055,7 +6056,7 @@ Department of Energy,Argonne National Laboratory,pt7.fps.anl.gov,Filter
 Department of Energy,Argonne National Laboratory,pt7.iac.anl.gov,Filter
 Department of Energy,Argonne National Laboratory,pt8.iac.anl.gov,Filter
 Department of Energy,Argonne National Laboratory,pt9.iac.anl.gov,Filter
-Department of Energy,Argonne National Laboratory,public-search.anl.gov,"Filter,Status Code"
+Department of Energy,Argonne National Laboratory,public-search.anl.gov,Filter
 Department of Energy,Argonne National Laboratory,publications.anl.gov,"Filter,Status Code"
 Department of Energy,Argonne National Laboratory,qr-d.aps.anl.gov,Filter
 Department of Energy,Argonne National Laboratory,raas.anl.gov,"Filter,Status Code"
@@ -6374,7 +6375,7 @@ Department of Energy,Fermi National Accelerator Laboratory,boudin.fnal.gov,Filte
 Department of Energy,Fermi National Accelerator Laboratory,bps.fnal.gov,"Filter,Status Code"
 Department of Energy,Fermi National Accelerator Laboratory,bss.fnal.gov,Filter
 Department of Energy,Fermi National Accelerator Laboratory,cad.fnal.gov,"Filter,Status Code"
-Department of Energy,Fermi National Accelerator Laboratory,calendar.fnal.gov,Filter
+Department of Energy,Fermi National Accelerator Laboratory,calendar.fnal.gov,"Filter,Redirect,Status Code"
 Department of Energy,Fermi National Accelerator Laboratory,ccd.fnal.gov,Filter
 Department of Energy,Fermi National Accelerator Laboratory,cd-docdb.fnal.gov,"Filter,Status Code"
 Department of Energy,Fermi National Accelerator Laboratory,cdcvs.fnal.gov,"Filter,Redirect"
@@ -6394,7 +6395,7 @@ Department of Energy,Fermi National Accelerator Laboratory,contractorassurance.f
 Department of Energy,Fermi National Accelerator Laboratory,cvmfs.fnal.gov,Filter
 Department of Energy,Fermi National Accelerator Laboratory,cybersecurity-atwork.fnal.gov,"Filter,Status Code"
 Department of Energy,Fermi National Accelerator Laboratory,cybersecurity.fnal.gov,Filter
-Department of Energy,Fermi National Accelerator Laboratory,darkside-docdb.fnal.gov,Filter
+Department of Energy,Fermi National Accelerator Laboratory,darkside-docdb.fnal.gov,"Filter,Status Code"
 Department of Energy,Fermi National Accelerator Laboratory,dbb.fnal.gov,Filter
 Department of Energy,Fermi National Accelerator Laboratory,dbweb0.fnal.gov,Filter
 Department of Energy,Fermi National Accelerator Laboratory,decam.fnal.gov,"Filter,Status Code"
@@ -6469,7 +6470,7 @@ Department of Energy,Fermi National Accelerator Laboratory,holometer.fnal.gov,"F
 Department of Energy,Fermi National Accelerator Laboratory,home.fnal.gov,"Filter,Status Code"
 Department of Energy,Fermi National Accelerator Laboratory,hr.fnal.gov,"Filter,Status Code"
 Department of Energy,Fermi National Accelerator Laboratory,hypermail.fnal.gov,"Filter,Redirect"
-Department of Energy,Fermi National Accelerator Laboratory,iarc.fnal.gov,"Filter,Status Code"
+Department of Energy,Fermi National Accelerator Laboratory,iarc.fnal.gov,Filter
 Department of Energy,Fermi National Accelerator Laboratory,icarus-exp.fnal.gov,"Filter,Status Code"
 Department of Energy,Fermi National Accelerator Laboratory,icarus.fnal.gov,"Filter,Status Code"
 Department of Energy,Fermi National Accelerator Laboratory,icfa.fnal.gov,"Filter,Redirect,Status Code"
@@ -6490,14 +6491,14 @@ Department of Energy,Fermi National Accelerator Laboratory,isd-atwork.fnal.gov,"
 Department of Energy,Fermi National Accelerator Laboratory,isd.fnal.gov,Filter
 Department of Energy,Fermi National Accelerator Laboratory,jobs.fnal.gov,"Filter,Redirect"
 Department of Energy,Fermi National Accelerator Laboratory,kits.fnal.gov,"Filter,Redirect"
-Department of Energy,Fermi National Accelerator Laboratory,ktev.fnal.gov,"Filter,Status Code"
+Department of Energy,Fermi National Accelerator Laboratory,ktev.fnal.gov,Filter
 Department of Energy,Fermi National Accelerator Laboratory,lariat-dqm.fnal.gov,Filter
 Department of Energy,Fermi National Accelerator Laboratory,lariat.fnal.gov,"Filter,Status Code"
 Department of Energy,Fermi National Accelerator Laboratory,larp.fnal.gov,"Filter,Redirect,Status Code"
 Department of Energy,Fermi National Accelerator Laboratory,larpdocs.fnal.gov,"Filter,Status Code"
 Department of Energy,Fermi National Accelerator Laboratory,lartpc-docdb.fnal.gov,"Filter,Status Code"
 Department of Energy,Fermi National Accelerator Laboratory,lbne2-docdb.fnal.gov,"Filter,Status Code"
-Department of Energy,Fermi National Accelerator Laboratory,lbnf-dune.fnal.gov,Filter
+Department of Energy,Fermi National Accelerator Laboratory,lbnf-dune.fnal.gov,"Filter,Status Code"
 Department of Energy,Fermi National Accelerator Laboratory,lcls-ii.fnal.gov,Filter
 Department of Energy,Fermi National Accelerator Laboratory,ldapmaint1.fnal.gov,"Filter,Status Code"
 Department of Energy,Fermi National Accelerator Laboratory,ldrd.fnal.gov,"Filter,Redirect"
@@ -6522,7 +6523,7 @@ Department of Energy,Fermi National Accelerator Laboratory,microboone.fnal.gov,"
 Department of Energy,Fermi National Accelerator Laboratory,minerva-docdb.fnal.gov,"Filter,Status Code"
 Department of Energy,Fermi National Accelerator Laboratory,minerva.fnal.gov,"Filter,Status Code"
 Department of Energy,Fermi National Accelerator Laboratory,minerva05.fnal.gov,Filter
-Department of Energy,Fermi National Accelerator Laboratory,minos-docdb.fnal.gov,"Filter,Status Code"
+Department of Energy,Fermi National Accelerator Laboratory,minos-docdb.fnal.gov,Filter
 Department of Energy,Fermi National Accelerator Laboratory,mipp-docdb.fnal.gov,"Filter,Status Code"
 Department of Energy,Fermi National Accelerator Laboratory,mnvevd1.fnal.gov,Filter
 Department of Energy,Fermi National Accelerator Laboratory,mu2e-docdb.fnal.gov,Filter
@@ -6530,7 +6531,7 @@ Department of Energy,Fermi National Accelerator Laboratory,mu2e.fnal.gov,"Filter
 Department of Energy,Fermi National Accelerator Laboratory,mu2emag-docdb.fnal.gov,"Filter,Status Code"
 Department of Energy,Fermi National Accelerator Laboratory,muon-g-2.fnal.gov,"Filter,Status Code"
 Department of Energy,Fermi National Accelerator Laboratory,muon.fnal.gov,"Filter,Status Code"
-Department of Energy,Fermi National Accelerator Laboratory,net.fnal.gov,"Filter,Status Code"
+Department of Energy,Fermi National Accelerator Laboratory,net.fnal.gov,Filter
 Department of Energy,Fermi National Accelerator Laboratory,netvpn.fnal.gov,Filter
 Department of Energy,Fermi National Accelerator Laboratory,neutrino.fnal.gov,"Filter,Redirect,Status Code"
 Department of Energy,Fermi National Accelerator Laboratory,neutrinophysics.fnal.gov,"Filter,Status Code"
@@ -6592,16 +6593,16 @@ Department of Energy,Fermi National Accelerator Laboratory,sbl-neutrinos.fnal.go
 Department of Energy,Fermi National Accelerator Laboratory,sbn-docdb.fnal.gov,"Filter,Status Code"
 Department of Energy,Fermi National Accelerator Laboratory,sbn-nd.fnal.gov,"Filter,Status Code"
 Department of Energy,Fermi National Accelerator Laboratory,sbn.fnal.gov,"Filter,Status Code"
-Department of Energy,Fermi National Accelerator Laboratory,scisoft.fnal.gov,Filter
+Department of Energy,Fermi National Accelerator Laboratory,scisoft.fnal.gov,"Filter,Status Code"
 Department of Energy,Fermi National Accelerator Laboratory,seaquest-docdb.fnal.gov,"Filter,Status Code"
 Department of Energy,Fermi National Accelerator Laboratory,security.fnal.gov,Filter
 Department of Energy,Fermi National Accelerator Laboratory,semd-atwork.fnal.gov,"Filter,Status Code"
 Department of Energy,Fermi National Accelerator Laboratory,servicedesk.fnal.gov,"Filter,Redirect"
 Department of Energy,Fermi National Accelerator Laboratory,sist.fnal.gov,Filter
 Department of Energy,Fermi National Accelerator Laboratory,smp.fnal.gov,"Filter,Redirect"
-Department of Energy,Fermi National Accelerator Laboratory,snap-docdb.fnal.gov,"Filter,Status Code"
+Department of Energy,Fermi National Accelerator Laboratory,snap-docdb.fnal.gov,Filter
 Department of Energy,Fermi National Accelerator Laboratory,sorry.fnal.gov,"Filter,Status Code"
-Department of Energy,Fermi National Accelerator Laboratory,spinquest.fnal.gov,Filter
+Department of Energy,Fermi National Accelerator Laboratory,spinquest.fnal.gov,"Filter,Status Code"
 Department of Energy,Fermi National Accelerator Laboratory,sqmscenter.fnal.gov,"Filter,Status Code"
 Department of Energy,Fermi National Accelerator Laboratory,supercdms-docdb.fnal.gov,"Filter,Status Code"
 Department of Energy,Fermi National Accelerator Laboratory,sustainability.fnal.gov,"Filter,Status Code"
@@ -6610,7 +6611,7 @@ Department of Energy,Fermi National Accelerator Laboratory,synoptic.fnal.gov,Fil
 Department of Energy,Fermi National Accelerator Laboratory,t962.fnal.gov,Filter
 Department of Energy,Fermi National Accelerator Laboratory,targets.fnal.gov,"Filter,Status Code"
 Department of Energy,Fermi National Accelerator Laboratory,tcxen.fnal.gov,Filter
-Department of Energy,Fermi National Accelerator Laboratory,td.fnal.gov,"Filter,Redirect"
+Department of Energy,Fermi National Accelerator Laboratory,td.fnal.gov,Filter
 Department of Energy,Fermi National Accelerator Laboratory,technology-atwork.fnal.gov,"Filter,Status Code"
 Department of Energy,Fermi National Accelerator Laboratory,technology.fnal.gov,Filter
 Department of Energy,Fermi National Accelerator Laboratory,techpubs.fnal.gov,"Filter,Status Code"
@@ -6674,7 +6675,6 @@ Department of Energy,Fermi National Accelerator Laboratory,www-mi.fnal.gov,Redir
 Department of Energy,Fermi National Accelerator Laboratory,www-minimax.fnal.gov,Status Code
 Department of Energy,Fermi National Accelerator Laboratory,www-mipp.fnal.gov,Status Code
 Department of Energy,Fermi National Accelerator Laboratory,www-muon.fnal.gov,"Redirect,Status Code"
-Department of Energy,Fermi National Accelerator Laboratory,www-nova.fnal.gov,"Redirect,Status Code"
 Department of Energy,Fermi National Accelerator Laboratory,www-numi.fnal.gov,Status Code
 Department of Energy,Fermi National Accelerator Laboratory,www-off-axis.fnal.gov,Status Code
 Department of Energy,Fermi National Accelerator Laboratory,www-org.fnal.gov,"Redirect,Status Code"
@@ -6685,6 +6685,7 @@ Department of Energy,Fermi National Accelerator Laboratory,www-root.fnal.gov,Sta
 Department of Energy,Fermi National Accelerator Laboratory,www-runco.fnal.gov,"Redirect,Status Code"
 Department of Energy,Fermi National Accelerator Laboratory,www-sciboone.fnal.gov,Status Code
 Department of Energy,Fermi National Accelerator Laboratory,www-selex.fnal.gov,Status Code
+Department of Energy,Fermi National Accelerator Laboratory,www-ssch.fnal.gov,Status Code
 Department of Energy,Fermi National Accelerator Laboratory,www-star.fnal.gov,Status Code
 Department of Energy,Fermi National Accelerator Laboratory,www-tdserver1.fnal.gov,Status Code
 Department of Energy,Fermi National Accelerator Laboratory,www-tele.fnal.gov,Redirect
@@ -6714,14 +6715,14 @@ Department of Energy,Hanford Mission Integration Solutions,vtours.hanford.gov,Fi
 Department of Energy,Hanford Mission Integration Solutions,webproxy.rl.gov,Filter
 Department of Energy,Hanford Mission Integration Solutions,www5.hanford.gov,Status Code
 Department of Energy,Idaho National Laboratory,aienergyworkshop2023.inl.gov,Filter
-Department of Energy,Idaho National Laboratory,art.inl.gov,"Filter,Status Code"
+Department of Energy,Idaho National Laboratory,art.inl.gov,Filter
 Department of Energy,Idaho National Laboratory,asi.inl.gov,"Filter,Status Code"
 Department of Energy,Idaho National Laboratory,at.inl.gov,Filter
 Department of Energy,Idaho National Laboratory,avt.inl.gov,"Filter,Status Code"
 Department of Energy,Idaho National Laboratory,bioenergy.inl.gov,"Filter,Status Code"
 Department of Energy,Idaho National Laboratory,bioenergylibrary.inl.gov,"Filter,Status Code"
 Department of Energy,Idaho National Laboratory,busoperations.inl.gov,Filter
-Department of Energy,Idaho National Laboratory,civet.inl.gov,Filter
+Department of Energy,Idaho National Laboratory,civet.inl.gov,"Filter,Status Code"
 Department of Energy,Idaho National Laboratory,csdet.inl.gov,"Filter,Status Code"
 Department of Energy,Idaho National Laboratory,cyote.inl.gov,"Filter,Status Code"
 Department of Energy,Idaho National Laboratory,cytrics.inl.gov,"Filter,Status Code"
@@ -6748,7 +6749,7 @@ Department of Energy,Idaho National Laboratory,lersearch.acc.inl.gov,"Filter,Sta
 Department of Energy,Idaho National Laboratory,lersearch.inl.gov,"Filter,Status Code"
 Department of Energy,Idaho National Laboratory,lwrs.inl.gov,"Filter,Status Code"
 Department of Energy,Idaho National Laboratory,mapep.inl.gov,Filter
-Department of Energy,Idaho National Laboratory,mooseframework.inl.gov,Filter
+Department of Energy,Idaho National Laboratory,mooseframework.inl.gov,"Filter,Status Code"
 Department of Energy,Idaho National Laboratory,neams.inl.gov,"Filter,Status Code"
 Department of Energy,Idaho National Laboratory,neup.inl.gov,"Filter,Status Code"
 Department of Energy,Idaho National Laboratory,nmed.acc.inl.gov,"Filter,Status Code"
@@ -6858,7 +6859,7 @@ Department of Energy,Lawrence Berkeley National Laboratory,berkeleyearth.lbl.gov
 Department of Energy,Lawrence Berkeley National Laboratory,berkeleylab-erg.lbl.gov,Filter
 Department of Energy,Lawrence Berkeley National Laboratory,berkeleylabexperts.lbl.gov,Filter
 Department of Energy,Lawrence Berkeley National Laboratory,berkeleylabnext90.lbl.gov,Filter
-Department of Energy,Lawrence Berkeley National Laboratory,berkeleyquantum.lbl.gov,"Filter,Redirect,Status Code"
+Department of Energy,Lawrence Berkeley National Laboratory,berkeleyquantum.lbl.gov,Filter
 Department of Energy,Lawrence Berkeley National Laboratory,berkelium.scs.lbl.gov,Filter
 Department of Energy,Lawrence Berkeley National Laboratory,bestar.lbl.gov,Filter
 Department of Energy,Lawrence Berkeley National Laboratory,bicoid.lbl.gov,Filter
@@ -6966,7 +6967,7 @@ Department of Energy,Lawrence Berkeley National Laboratory,coursebuilder.lbl.gov
 Department of Energy,Lawrence Berkeley National Laboratory,covid.lbl.gov,"Filter,Redirect,Status Code"
 Department of Energy,Lawrence Berkeley National Laboratory,cpod2013.lbl.gov,Filter
 Department of Energy,Lawrence Berkeley National Laboratory,craftfair.lbl.gov,Filter
-Department of Energy,Lawrence Berkeley National Laboratory,crd-legacy.lbl.gov,Filter
+Department of Energy,Lawrence Berkeley National Laboratory,crd-legacy.lbl.gov,"Filter,Redirect"
 Department of Energy,Lawrence Berkeley National Laboratory,crd.lbl.gov,"Filter,Redirect"
 Department of Energy,Lawrence Berkeley National Laboratory,crdldap.lbl.gov,Filter
 Department of Energy,Lawrence Berkeley National Laboratory,crdlogin.lbl.gov,Filter
@@ -7150,7 +7151,7 @@ Department of Energy,Lawrence Berkeley National Laboratory,globus.lbl.gov,Filter
 Department of Energy,Lawrence Berkeley National Laboratory,gmail.lbl.gov,Filter
 Department of Energy,Lawrence Berkeley National Laboratory,go.lbl.gov,Filter
 Department of Energy,Lawrence Berkeley National Laboratory,go2.hpcs.lbl.gov,Filter
-Department of Energy,Lawrence Berkeley National Laboratory,goldberg.lbl.gov,"Filter,Status Code"
+Department of Energy,Lawrence Berkeley National Laboratory,goldberg.lbl.gov,Filter
 Department of Energy,Lawrence Berkeley National Laboratory,great-ns.lbl.gov,Filter
 Department of Energy,Lawrence Berkeley National Laboratory,greengenes.lbl.gov,Filter
 Department of Energy,Lawrence Berkeley National Laboratory,greta.lbl.gov,Filter
@@ -7349,7 +7350,7 @@ Department of Energy,Lawrence Berkeley National Laboratory,newscenter.lbl.gov,"F
 Department of Energy,Lawrence Berkeley National Laboratory,next.bsisb.lbl.gov,"Filter,Status Code"
 Department of Energy,Lawrence Berkeley National Laboratory,nextgen.lbl.gov,"Filter,Status Code"
 Department of Energy,Lawrence Berkeley National Laboratory,ngee-tropics.lbl.gov,Filter
-Department of Energy,Lawrence Berkeley National Laboratory,ngt-data.lbl.gov,Filter
+Department of Energy,Lawrence Berkeley National Laboratory,ngt-data.lbl.gov,"Filter,Redirect"
 Department of Energy,Lawrence Berkeley National Laboratory,nino.lbl.gov,Filter
 Department of Energy,Lawrence Berkeley National Laboratory,nobugs2006.lbl.gov,Filter
 Department of Energy,Lawrence Berkeley National Laboratory,nordman.lbl.gov,Filter
@@ -7640,7 +7641,6 @@ Department of Energy,Lawrence Berkeley National Laboratory,yiliu.lbl.gov,Filter
 Department of Energy,Lawrence Berkeley National Laboratory,yoga.lbl.gov,Filter
 Department of Energy,Lawrence Berkeley National Laboratory,zoneplate.lbl.gov,Filter
 Department of Energy,Lawrence Berkeley National Laboratory,zoom.lbl.gov,Filter
-Department of Energy,Lawrence Livermore National Laboratory,adfs.llnl.gov,Status Code
 Department of Energy,Lawrence Livermore National Laboratory,adfsdev.everyone.llnl.gov,Filter
 Department of Energy,Lawrence Livermore National Laboratory,aims.llnl.gov,"Filter,Redirect"
 Department of Energy,Lawrence Livermore National Laboratory,aims1.llnl.gov,Filter
@@ -8187,7 +8187,7 @@ Department of Energy,Los Alamos National Laboratory,p25-f5.lanl.gov,Filter
 Department of Energy,Los Alamos National Laboratory,p25ext.lanl.gov,Filter
 Department of Energy,Los Alamos National Laboratory,panic05.lanl.gov,Filter
 Department of Energy,Los Alamos National Laboratory,peakeasy.lanl.gov,Filter
-Department of Energy,Los Alamos National Laboratory,periodic.lanl.gov,"Filter,Redirect,Status Code"
+Department of Energy,Los Alamos National Laboratory,periodic.lanl.gov,"Filter,Redirect"
 Department of Energy,Los Alamos National Laboratory,permalink.lanl.gov,Filter
 Department of Energy,Los Alamos National Laboratory,persec2.lanl.gov,"Filter,Redirect"
 Department of Energy,Los Alamos National Laboratory,phage-beta-f5.lanl.gov,Filter
@@ -8629,8 +8629,8 @@ Department of Energy,Oak Ridge National Laboratory,nobel.ornl.gov,Filter
 Department of Energy,Oak Ridge National Laboratory,nsddtransfer.ornl.gov,Filter
 Department of Energy,Oak Ridge National Laboratory,nsddupload.ornl.gov,Filter
 Department of Energy,Oak Ridge National Laboratory,oakridgereservationhunts.ornl.gov,Filter
-Department of Energy,Oak Ridge National Laboratory,oauth-openshift.apps.marble.ccs.ornl.gov,Status Code
-Department of Energy,Oak Ridge National Laboratory,oauth-openshift.apps.onyx.ccs.ornl.gov,Status Code
+Department of Energy,Oak Ridge National Laboratory,oauth-openshift.apps.marble.ccs.ornl.gov,"Filter,Status Code"
+Department of Energy,Oak Ridge National Laboratory,oauth-openshift.apps.onyx.ccs.ornl.gov,"Filter,Status Code"
 Department of Energy,Oak Ridge National Laboratory,oclcproxy.ornl.gov,Filter
 Department of Energy,Oak Ridge National Laboratory,olcf.ornl.gov,Filter
 Department of Energy,Oak Ridge National Laboratory,onyx.ccs.ornl.gov,"Filter,Redirect"
@@ -8638,13 +8638,13 @@ Department of Energy,Oak Ridge National Laboratory,opsadfs.ornl.gov,Filter
 Department of Energy,Oak Ridge National Laboratory,ordose.ornl.gov,"Filter,Redirect"
 Department of Energy,Oak Ridge National Laboratory,ornl.gov,Filter
 Department of Energy,Oak Ridge National Laboratory,ornleoc.ornl.gov,Filter
-Department of Energy,Oak Ridge National Laboratory,ornleocalt.ornl.gov,Filter
+Department of Energy,Oak Ridge National Laboratory,ornleocalt.ornl.gov,"Filter,Status Code"
 Department of Energy,Oak Ridge National Laboratory,outreach.scidac.gov,"Filter,Redirect"
 Department of Energy,Oak Ridge National Laboratory,pabloseleson.ornl.gov,Filter
 Department of Energy,Oak Ridge National Laboratory,pace.ornl.gov,Filter
 Department of Energy,Oak Ridge National Laboratory,pace1.ornl.gov,Filter
 Department of Energy,Oak Ridge National Laboratory,pace2.ornl.gov,Filter
-Department of Energy,Oak Ridge National Laboratory,pacefs.ornl.gov,Status Code
+Department of Energy,Oak Ridge National Laboratory,pacefs.ornl.gov,"Filter,Status Code"
 Department of Energy,Oak Ridge National Laboratory,pdt.ornl.gov,Filter
 Department of Energy,Oak Ridge National Laboratory,peemrc-qa.ornl.gov,Redirect
 Department of Energy,Oak Ridge National Laboratory,peemrc.ornl.gov,"Filter,Redirect"
@@ -8666,7 +8666,7 @@ Department of Energy,Oak Ridge National Laboratory,qa.csmb.ornl.gov,Redirect
 Department of Energy,Oak Ridge National Laboratory,qa.esd.ornl.gov,Redirect
 Department of Energy,Oak Ridge National Laboratory,qa.visac.ornl.gov,Redirect
 Department of Energy,Oak Ridge National Laboratory,quantum-qa.ornl.gov,Redirect
-Department of Energy,Oak Ridge National Laboratory,quantum.ornl.gov,Filter
+Department of Energy,Oak Ridge National Laboratory,quantum.ornl.gov,"Filter,Redirect"
 Department of Energy,Oak Ridge National Laboratory,radware.phy.ornl.gov,Filter
 Department of Energy,Oak Ridge National Laboratory,rais.ornl.gov,Filter
 Department of Energy,Oak Ridge National Laboratory,register.ornl.gov,Filter
@@ -8770,7 +8770,6 @@ Department of Energy,Oak Ridge National Laboratory,www-qa.csmb.ornl.gov,Redirect
 Department of Energy,Oak Ridge National Laboratory,www-qa.esd.ornl.gov,Redirect
 Department of Energy,Oak Ridge National Laboratory,www-qa.visac.ornl.gov,Redirect
 Department of Energy,Oak Ridge National Laboratory,www-rsicc.ornl.gov,Redirect
-Department of Energy,Oak Ridge National Laboratory,wwwplatform.ornl.gov,"Filter,Redirect"
 Department of Energy,Oak Ridge National Laboratory,wwwplatformstg.ornl.gov,Filter
 Department of Energy,Oak Ridge National Laboratory,xcams.ornl.gov,Filter
 Department of Energy,Office of Critical Minerals and Energy Innovation,biomassboard.gov,Filter
@@ -8874,8 +8873,8 @@ Department of Energy,Office of the Chief Information Officer,data.doe.gov,Filter
 Department of Energy,Office of the Chief Information Officer,data.jgi.doe.gov,Filter
 Department of Energy,Office of the Chief Information Officer,desktop.vdi.doe.gov,Filter
 Department of Energy,Office of the Chief Information Officer,devra.kcnsc.doe.gov,Filter
-Department of Energy,Office of the Chief Information Officer,directives.doe.gov,"Filter,Redirect"
-Department of Energy,Office of the Chief Information Officer,directives.nnsa.doe.gov,Filter
+Department of Energy,Office of the Chief Information Officer,directives.doe.gov,Filter
+Department of Energy,Office of the Chief Information Officer,directives.nnsa.doe.gov,"Filter,Redirect"
 Department of Energy,Office of the Chief Information Officer,directives.nnsa.energy.gov,"Filter,Status Code"
 Department of Energy,Office of the Chief Information Officer,distribution.science.energy.gov,Filter
 Department of Energy,Office of the Chief Information Officer,diversity.energy.gov,"Filter,Redirect,Status Code"
@@ -8895,7 +8894,7 @@ Department of Energy,Office of the Chief Information Officer,edx.netl.doe.gov,Fi
 Department of Energy,Office of the Chief Information Officer,eere-exchange.energy.gov,Filter
 Department of Energy,Office of the Chief Information Officer,eere-pmc.energy.gov,Filter
 Department of Energy,Office of the Chief Information Officer,eere.doe.gov,Filter
-Department of Energy,Office of the Chief Information Officer,eere.energy.gov,Filter
+Department of Energy,Office of the Chief Information Officer,eere.energy.gov,"Filter,Redirect"
 Department of Energy,Office of the Chief Information Officer,eerelabplanning.ee.doe.gov,Filter
 Department of Energy,Office of the Chief Information Officer,eeremfareg.ee.doe.gov,Filter
 Department of Energy,Office of the Chief Information Officer,eereprojects.ee.doe.gov,Filter
@@ -8924,7 +8923,7 @@ Department of Energy,Office of the Chief Information Officer,etec.energy.gov,Fil
 Department of Energy,Office of the Chief Information Officer,etqp.ntc.doe.gov,"Filter,Status Code"
 Department of Energy,Office of the Chief Information Officer,exchange.energy.gov,Filter
 Department of Energy,Office of the Chief Information Officer,exdoewac.ee.doe.gov,Filter
-Department of Energy,Office of the Chief Information Officer,exsitu.wipp.energy.gov,"Filter,Status Code"
+Department of Energy,Office of the Chief Information Officer,exsitu.wipp.energy.gov,Filter
 Department of Energy,Office of the Chief Information Officer,ext.em-la.doe.gov,Filter
 Department of Energy,Office of the Chief Information Officer,extportal.y12.doe.gov,Filter
 Department of Energy,Office of the Chief Information Officer,federalfleets.energy.gov,Filter
@@ -8985,7 +8984,7 @@ Department of Energy,Office of the Chief Information Officer,jss.energy.gov,Filt
 Department of Energy,Office of the Chief Information Officer,kcnsc.doe.gov,Filter
 Department of Energy,Office of the Chief Information Officer,kiteworks.doe.gov,Filter
 Department of Energy,Office of the Chief Information Officer,laao.doe.gov,Filter
-Department of Energy,Office of the Chief Information Officer,learningnucleus.energy.gov,"Filter,Redirect"
+Department of Energy,Office of the Chief Information Officer,learningnucleus.energy.gov,Filter
 Department of Energy,Office of the Chief Information Officer,learningnucleusdev.energy.gov,"Filter,Status Code"
 Department of Energy,Office of the Chief Information Officer,learningnucleustest.energy.gov,Filter
 Department of Energy,Office of the Chief Information Officer,lessonslearned.doe.gov,Filter
@@ -9140,7 +9139,7 @@ Department of Energy,Office of the Chief Information Officer,vsp.lm.doe.gov,Filt
 Department of Energy,Office of the Chief Information Officer,wdh.energy.gov,Filter
 Department of Energy,Office of the Chief Information Officer,weatherization.energy.gov,"Filter,Redirect"
 Department of Energy,Office of the Chief Information Officer,wind.energy.gov,"Filter,Redirect"
-Department of Energy,Office of the Chief Information Officer,windexchange.energy.gov,"Filter,Redirect"
+Department of Energy,Office of the Chief Information Officer,windexchange.energy.gov,Filter
 Department of Energy,Office of the Chief Information Officer,wip.energy.gov,"Filter,Redirect"
 Department of Energy,Office of the Chief Information Officer,wipp.energy.gov,Filter
 Department of Energy,Office of the Chief Information Officer,workplace.science.doe.gov,Filter
@@ -9148,7 +9147,7 @@ Department of Energy,Office of the Chief Information Officer,wv.doe.gov,Filter
 Department of Energy,Office of the Chief Information Officer,wvphaseonestudies.emcbc.doe.gov,Filter
 Department of Energy,Office of the Chief Information Officer,y12.doe.gov,Filter
 Department of Energy,Pacific Northwest National Laboratory,a2e.pnnl.gov,Filter
-Department of Energy,Pacific Northwest National Laboratory,adfs.pnnl.gov,"Filter,Status Code"
+Department of Energy,Pacific Northwest National Laboratory,adfs.pnnl.gov,Filter
 Department of Energy,Pacific Northwest National Laboratory,adfs2.pnnl.gov,Filter
 Department of Energy,Pacific Northwest National Laboratory,aim.pnnl.gov,Filter
 Department of Energy,Pacific Northwest National Laboratory,alerts.pnl.gov,Filter
@@ -9400,7 +9399,6 @@ Department of Energy,Pacific Northwest National Laboratory,redirect.pnnl.gov,Fil
 Department of Energy,Pacific Northwest National Laboratory,release.my.emsl.pnnl.gov,"Filter,Redirect"
 Department of Energy,Pacific Northwest National Laboratory,remote-fo.pnl.gov,Filter
 Department of Energy,Pacific Northwest National Laboratory,remote.pnl.gov,Redirect
-Department of Energy,Pacific Northwest National Laboratory,remote.pnnl.gov,Redirect
 Department of Energy,Pacific Northwest National Laboratory,remote1-fo.pnl.gov,Filter
 Department of Energy,Pacific Northwest National Laboratory,remote1.pnl.gov,Filter
 Department of Energy,Pacific Northwest National Laboratory,reside.pnnl.gov,Filter
@@ -9427,7 +9425,7 @@ Department of Energy,Pacific Northwest National Laboratory,spteams1.pnnl.gov,Fil
 Department of Energy,Pacific Northwest National Laboratory,spteams2.pnnl.gov,Filter
 Department of Energy,Pacific Northwest National Laboratory,starlight.pnl.gov,Filter
 Department of Energy,Pacific Northwest National Laboratory,starlight.pnnl.gov,Filter
-Department of Energy,Pacific Northwest National Laboratory,start-development.pnnl.gov,Status Code
+Department of Energy,Pacific Northwest National Laboratory,start-development.pnnl.gov,"Filter,Status Code"
 Department of Energy,Pacific Northwest National Laboratory,status.my.emsl.pnnl.gov,"Filter,Redirect"
 Department of Energy,Pacific Northwest National Laboratory,stem-ed.pnnl.gov,Filter
 Department of Energy,Pacific Northwest National Laboratory,stomp.pnl.gov,Filter
@@ -9850,9 +9848,9 @@ Department of Energy,Sandia National Laboratories,vorocrust.sandia.gov,Filter
 Department of Energy,Sandia National Laboratories,wastewater.sandia.gov,Filter
 Department of Energy,Sandia National Laboratories,waterpower.sandia.gov,Filter
 Department of Energy,Sandia National Laboratories,webcars.sandia.gov,Filter
-Department of Energy,Sandia National Laboratories,webprod.sandia.gov,Filter
+Department of Energy,Sandia National Laboratories,webprod.sandia.gov,"Filter,Redirect"
 Department of Energy,Sandia National Laboratories,wiki.sandia.gov,Filter
-Department of Energy,Sandia National Laboratories,windpower.sandia.gov,"Filter,Redirect"
+Department of Energy,Sandia National Laboratories,windpower.sandia.gov,Filter
 Department of Energy,Sandia National Laboratories,worksafe.sandia.gov,Filter
 Department of Energy,Sandia National Laboratories,wp.sandia.gov,Filter
 Department of Energy,Sandia National Laboratories,ws05snlntz.sandia.gov,Filter
@@ -9916,7 +9914,7 @@ Department of Health and Human Services,,getactive.gov,"Filter,Status Code"
 Department of Health and Human Services,,hhsoig.gov,Filter
 Department of Health and Human Services,,reproductivehealthservices.gov,Filter
 Department of Health and Human Services,Administration for Children and Families,acf-main-content-staging.acf.gov,Status Code
-Department of Health and Human Services,Administration for Children and Families,acf-main-pre-prod.acf.gov,Status Code
+Department of Health and Human Services,Administration for Children and Families,acf-main-pre-prod.acf.gov,"Filter,Status Code"
 Department of Health and Human Services,Administration for Children and Families,acf.gov,"Filter,Status Code"
 Department of Health and Human Services,Administration for Children and Families,am.grantsolutions.gov,"Filter,Redirect"
 Department of Health and Human Services,Administration for Children and Families,api.childwelfare.gov,"Filter,Status Code"
@@ -9925,7 +9923,7 @@ Department of Health and Human Services,Administration for Children and Families
 Department of Health and Human Services,Administration for Children and Families,armdemo.grantsolutions.gov,Filter
 Department of Health and Human Services,Administration for Children and Families,armws.grantsolutions.gov,Filter
 Department of Health and Human Services,Administration for Children and Families,armwsdemo.grantsolutions.gov,Filter
-Department of Health and Human Services,Administration for Children and Families,artifacts.childwelfare.gov,Status Code
+Department of Health and Human Services,Administration for Children and Families,artifacts.childwelfare.gov,"Filter,Status Code"
 Department of Health and Human Services,Administration for Children and Families,artmstest.grantsolutions.gov,"Filter,Redirect"
 Department of Health and Human Services,Administration for Children and Families,atims.acf.gov,"Filter,Status Code"
 Department of Health and Human Services,Administration for Children and Families,awsdemo.grantsolutions.gov,Filter
@@ -9934,7 +9932,7 @@ Department of Health and Human Services,Administration for Children and Families
 Department of Health and Human Services,Administration for Children and Families,capacity.childwelfare.gov,"Filter,Redirect"
 Department of Health and Human Services,Administration for Children and Families,cdc-home.grantsolutions.gov,Filter
 Department of Health and Human Services,Administration for Children and Families,cdc.grantsolutions.gov,Filter
-Department of Health and Human Services,Administration for Children and Families,childcare-pre-prod.acf.gov,Status Code
+Department of Health and Human Services,Administration for Children and Families,childcare-pre-prod.acf.gov,"Filter,Status Code"
 Department of Health and Human Services,Administration for Children and Families,childcare.acf.gov,"Filter,Status Code"
 Department of Health and Human Services,Administration for Children and Families,childcare.gov,"Filter,Status Code"
 Department of Health and Human Services,Administration for Children and Families,childwelfare.gov,Filter
@@ -9945,7 +9943,6 @@ Department of Health and Human Services,Administration for Children and Families
 Department of Health and Human Services,Administration for Children and Families,csbgpm.acf.gov,"Filter,Status Code"
 Department of Health and Human Services,Administration for Children and Families,cwlibrary.childwelfare.gov,Filter
 Department of Health and Human Services,Administration for Children and Families,cwpm.acf.gov,Filter
-Department of Health and Human Services,Administration for Children and Families,demo.grantsolutions.gov,Redirect
 Department of Health and Human Services,Administration for Children and Families,dev.grantsolutions.gov,Redirect
 Department of Health and Human Services,Administration for Children and Families,developer.grantsolutions.gov,Filter
 Department of Health and Human Services,Administration for Children and Families,erawebprod.grantsolutions.gov,"Filter,Redirect"
@@ -9972,7 +9969,7 @@ Department of Health and Human Services,Administration for Children and Families
 Department of Health and Human Services,Administration for Children and Families,liheappm.acf.gov,Filter
 Department of Health and Human Services,Administration for Children and Families,mgm.grantsolutions.gov,Filter
 Department of Health and Human Services,Administration for Children and Families,ncsacw-dev-static.acf.gov,Status Code
-Department of Health and Human Services,Administration for Children and Families,ncsacw-pre-prod.acf.gov,Status Code
+Department of Health and Human Services,Administration for Children and Families,ncsacw-pre-prod.acf.gov,"Filter,Status Code"
 Department of Health and Human Services,Administration for Children and Families,ncsacw-ta.acf.gov,"Filter,Status Code"
 Department of Health and Human Services,Administration for Children and Families,ncsacw-test-static.acf.gov,Status Code
 Department of Health and Human Services,Administration for Children and Families,ncsacw.acf.gov,Filter
@@ -9980,7 +9977,7 @@ Department of Health and Human Services,Administration for Children and Families
 Department of Health and Human Services,Administration for Children and Families,ncw.acf.gov,Filter
 Department of Health and Human Services,Administration for Children and Families,ncwcia.childwelfare.gov,Filter
 Department of Health and Human Services,Administration for Children and Families,nexus.grantsolutions.gov,Filter
-Department of Health and Human Services,Administration for Children and Families,occms-pre-prod.acf.gov,Status Code
+Department of Health and Human Services,Administration for Children and Families,occms-pre-prod.acf.gov,"Filter,Status Code"
 Department of Health and Human Services,Administration for Children and Families,ohswebprod.grantsolutions.gov,"Filter,Redirect"
 Department of Health and Human Services,Administration for Children and Families,oldc.grantsolutions.gov,"Filter,Status Code"
 Department of Health and Human Services,Administration for Children and Families,oldcdemo.grantsolutions.gov,Filter
@@ -10023,6 +10020,7 @@ Department of Health and Human Services,Administration for Community Living,agin
 Department of Health and Human Services,Administration for Community Living,ak20.acl.gov,"Filter,Status Code"
 Department of Health and Human Services,Administration for Community Living,ak21.acl.gov,"Filter,Status Code"
 Department of Health and Human Services,Administration for Community Living,ak3.acl.gov,Filter
+Department of Health and Human Services,Administration for Community Living,ak6.acl.gov,Filter
 Department of Health and Human Services,Administration for Community Living,ak7.acl.gov,"Filter,Status Code"
 Department of Health and Human Services,Administration for Community Living,aoa.acl.gov,"Filter,Redirect"
 Department of Health and Human Services,Administration for Community Living,aoa.gov,"Filter,Redirect"
@@ -10061,7 +10059,7 @@ Department of Health and Human Services,Administration for Community Living,norc
 Department of Health and Human Services,Administration for Community Living,nwd.acl.gov,"Filter,Redirect"
 Department of Health and Human Services,Administration for Community Living,oaaps-pilot.acl.gov,Filter
 Department of Health and Human Services,Administration for Community Living,olderindians.acl.gov,Filter
-Department of Health and Human Services,Administration for Community Living,pfs2.acl.gov,Status Code
+Department of Health and Human Services,Administration for Community Living,pfs2.acl.gov,"Filter,Status Code"
 Department of Health and Human Services,Administration for Community Living,pgw1.acl.gov,"Filter,Status Code"
 Department of Health and Human Services,Administration for Community Living,sirs.acl.gov,Filter
 Department of Health and Human Services,Administration for Community Living,smpship.acl.gov,Filter
@@ -10100,6 +10098,7 @@ Department of Health and Human Services,Agency for Healthcare Research and Quali
 Department of Health and Human Services,Agency for Healthcare Research and Quality,ce.effectivehealthcare.ahrq.gov,"Filter,Status Code"
 Department of Health and Human Services,Agency for Healthcare Research and Quality,cma.ahrq.gov,Filter
 Department of Health and Human Services,Agency for Healthcare Research and Quality,cmatest.ahrq.gov,"Filter,Redirect"
+Department of Health and Human Services,Agency for Healthcare Research and Quality,cmext.ahrq.gov,Filter
 Department of Health and Human Services,Agency for Healthcare Research and Quality,cpsi.ahrq.gov,"Filter,Status Code"
 Department of Health and Human Services,Agency for Healthcare Research and Quality,dam.ahrq.gov,Filter
 Department of Health and Human Services,Agency for Healthcare Research and Quality,datatools.ahrq.gov,Filter
@@ -10108,6 +10107,7 @@ Department of Health and Human Services,Agency for Healthcare Research and Quali
 Department of Health and Human Services,Agency for Healthcare Research and Quality,digital9stg.ahrq.gov,Filter
 Department of Health and Human Services,Agency for Healthcare Research and Quality,distributor.hcup-us.ahrq.gov,"Filter,Redirect"
 Department of Health and Human Services,Agency for Healthcare Research and Quality,docs.ahrq.gov,Filter
+Department of Health and Human Services,Agency for Healthcare Research and Quality,docstest.ahrq.gov,Filter
 Department of Health and Human Services,Agency for Healthcare Research and Quality,dtp-stage.ahrq.gov,Redirect
 Department of Health and Human Services,Agency for Healthcare Research and Quality,ecareplan.ahrq.gov,"Filter,Status Code"
 Department of Health and Human Services,Agency for Healthcare Research and Quality,effectivehealthcare-admin.ahrq.gov,"Filter,Redirect"
@@ -10207,7 +10207,7 @@ Department of Health and Human Services,"Assistant Secretary for Planning and Ev
 Department of Health and Human Services,"Assistant Secretary for Planning and Evaluation, Office of the Secretary",youth.gov,Filter
 Department of Health and Human Services,"Assistant Secretary for Preparedness and Response, Office of the Secretary",ftp.medicalcountermeasures.gov,Status Code
 Department of Health and Human Services,"Assistant Secretary for Preparedness and Response, Office of the Secretary",medicalcountermeasures.gov,Filter
-Department of Health and Human Services,"Assistant Secretary for Preparedness and Response, Office of the Secretary",phe.gov,"Filter,Status Code"
+Department of Health and Human Services,"Assistant Secretary for Preparedness and Response, Office of the Secretary",phe.gov,Filter
 Department of Health and Human Services,Centers for Disease Control and Prevention,1cdp.cdc.gov,Filter
 Department of Health and Human Services,Centers for Disease Control and Prevention,4mmp.cdc.gov,"Filter,Redirect"
 Department of Health and Human Services,Centers for Disease Control and Prevention,adobeconnect-sp.cdc.gov,Filter
@@ -10244,7 +10244,7 @@ Department of Health and Human Services,Centers for Disease Control and Preventi
 Department of Health and Human Services,Centers for Disease Control and Prevention,chinese.cdc.gov,"Filter,Redirect"
 Department of Health and Human Services,Centers for Disease Control and Prevention,chronicdata.cdc.gov,Filter
 Department of Health and Human Services,Centers for Disease Control and Prevention,citgo-piv.cdc.gov,Filter
-Department of Health and Human Services,Centers for Disease Control and Prevention,citgo.cdc.gov,"Filter,Redirect"
+Department of Health and Human Services,Centers for Disease Control and Prevention,citgo.cdc.gov,"Filter,Status Code"
 Department of Health and Human Services,Centers for Disease Control and Prevention,citgotest.cdc.gov,Filter
 Department of Health and Human Services,Centers for Disease Control and Prevention,cl21vcse1.cdc.gov,Filter
 Department of Health and Human Services,Centers for Disease Control and Prevention,cl21vcse1.vtc.cdc.gov,Filter
@@ -10372,7 +10372,7 @@ Department of Health and Human Services,Centers for Disease Control and Preventi
 Department of Health and Human Services,Centers for Disease Control and Prevention,o365.cdc.gov,Filter
 Department of Health and Human Services,Centers for Disease Control and Prevention,oasis.cdc.gov,"Filter,Redirect"
 Department of Health and Human Services,Centers for Disease Control and Prevention,oasis.wtchp.cdc.gov,Filter
-Department of Health and Human Services,Centers for Disease Control and Prevention,oasisstage.wtchp.cdc.gov,"Filter,Status Code"
+Department of Health and Human Services,Centers for Disease Control and Prevention,oasisstage.wtchp.cdc.gov,Filter
 Department of Health and Human Services,Centers for Disease Control and Prevention,onemap.cdc.gov,Filter
 Department of Health and Human Services,Centers for Disease Control and Prevention,ontrac.cdc.gov,Filter
 Department of Health and Human Services,Centers for Disease Control and Prevention,open.cdc.gov,Filter
@@ -10425,7 +10425,7 @@ Department of Health and Human Services,Centers for Disease Control and Preventi
 Department of Health and Human Services,Centers for Disease Control and Prevention,sft1-sams.cdc.gov,Filter
 Department of Health and Human Services,Centers for Disease Control and Prevention,sft2-sams.cdc.gov,Filter
 Department of Health and Human Services,Centers for Disease Control and Prevention,sharefile-atl-zone1.cdc.gov,Filter
-Department of Health and Human Services,Centers for Disease Control and Prevention,sharefile.cdc.gov,Filter
+Department of Health and Human Services,Centers for Disease Control and Prevention,sharefile.cdc.gov,"Filter,Redirect"
 Department of Health and Human Services,Centers for Disease Control and Prevention,shi.cdc.gov,Filter
 Department of Health and Human Services,Centers for Disease Control and Prevention,simplereport.gov,Filter
 Department of Health and Human Services,Centers for Disease Control and Prevention,snapshot2024.atsdr.cdc.gov,Filter
@@ -10437,7 +10437,7 @@ Department of Health and Human Services,Centers for Disease Control and Preventi
 Department of Health and Human Services,Centers for Disease Control and Prevention,streaming.cdc.gov,Filter
 Department of Health and Human Services,Centers for Disease Control and Prevention,svi.cdc.gov,"Filter,Redirect"
 Department of Health and Human Services,Centers for Disease Control and Prevention,t-origin.cdc.gov,Filter
-Department of Health and Human Services,Centers for Disease Control and Prevention,t.cdc.gov,Filter
+Department of Health and Human Services,Centers for Disease Control and Prevention,t.cdc.gov,"Filter,Redirect"
 Department of Health and Human Services,Centers for Disease Control and Prevention,tceols.cdc.gov,"Filter,Redirect"
 Department of Health and Human Services,Centers for Disease Control and Prevention,techlab.cdc.gov,Filter
 Department of Health and Human Services,Centers for Disease Control and Prevention,testinglocator.cdc.gov,Filter
@@ -10460,7 +10460,7 @@ Department of Health and Human Services,Centers for Disease Control and Preventi
 Department of Health and Human Services,Centers for Disease Control and Prevention,vacuna.gov,"Filter,Status Code"
 Department of Health and Human Services,Centers for Disease Control and Prevention,vacunas.gov,Filter
 Department of Health and Human Services,Centers for Disease Control and Prevention,vaxvizapp-int.apps.ecpaas.cdc.gov,Filter
-Department of Health and Human Services,Centers for Disease Control and Prevention,vaxvizapp.cdc.gov,Filter
+Department of Health and Human Services,Centers for Disease Control and Prevention,vaxvizapp.cdc.gov,"Filter,Redirect"
 Department of Health and Human Services,Centers for Disease Control and Prevention,vetoviolence.cdc.gov,Filter
 Department of Health and Human Services,Centers for Disease Control and Prevention,vietnamese.cdc.gov,"Filter,Redirect"
 Department of Health and Human Services,Centers for Disease Control and Prevention,vtrcks-grantee-q5.cdc.gov,"Filter,Redirect"
@@ -10793,7 +10793,7 @@ Department of Health and Human Services,Centers for Medicare and Medicaid Servic
 Department of Health and Human Services,Centers for Medicare and Medicaid Services,macpro.cms.gov,"Filter,Redirect"
 Department of Health and Human Services,Centers for Medicare and Medicaid Services,macprotest0.cms.gov,Filter
 Department of Health and Human Services,Centers for Medicare and Medicaid Services,macprotest1.cms.gov,Filter
-Department of Health and Human Services,Centers for Medicare and Medicaid Services,macproval0.cms.gov,Filter
+Department of Health and Human Services,Centers for Medicare and Medicaid Services,macproval0.cms.gov,"Filter,Redirect"
 Department of Health and Human Services,Centers for Medicare and Medicaid Services,macproval1.cms.gov,Filter
 Department of Health and Human Services,Centers for Medicare and Medicaid Services,madie.cms.gov,Filter
 Department of Health and Human Services,Centers for Medicare and Medicaid Services,marketplace-int.api.healthcare.gov,"Filter,Status Code"
@@ -10814,7 +10814,7 @@ Department of Health and Human Services,Centers for Medicare and Medicaid Servic
 Department of Health and Human Services,Centers for Medicare and Medicaid Services,mdctcartsval.cms.gov,Filter
 Department of Health and Human Services,Centers for Medicare and Medicaid Services,mdcthcbs.cms.gov,"Filter,Redirect"
 Department of Health and Human Services,Centers for Medicare and Medicaid Services,mdcthcbsval.cms.gov,Filter
-Department of Health and Human Services,Centers for Medicare and Medicaid Services,mdctmcr.cms.gov,Filter
+Department of Health and Human Services,Centers for Medicare and Medicaid Services,mdctmcr.cms.gov,"Filter,Redirect"
 Department of Health and Human Services,Centers for Medicare and Medicaid Services,mdctmcrval.cms.gov,Filter
 Department of Health and Human Services,Centers for Medicare and Medicaid Services,mdctmfp.cms.gov,"Filter,Redirect"
 Department of Health and Human Services,Centers for Medicare and Medicaid Services,mdctmfpval.cms.gov,Filter
@@ -10966,7 +10966,7 @@ Department of Health and Human Services,Centers for Medicare and Medicaid Servic
 Department of Health and Human Services,Centers for Medicare and Medicaid Services,vpn.aws.healthcare.gov,Status Code
 Department of Health and Human Services,Centers for Medicare and Medicaid Services,vpnextt1.cms.gov,Filter
 Department of Health and Human Services,Centers for Medicare and Medicaid Services,webpricer.cms.gov,Filter
-Department of Health and Human Services,Centers for Medicare and Medicaid Services,webpricer.mps.cms.gov,Filter
+Department of Health and Human Services,Centers for Medicare and Medicaid Services,webpricer.mps.cms.gov,"Filter,Status Code"
 Department of Health and Human Services,Centers for Medicare and Medicaid Services,wms-mmdl-val.cms.gov,Filter
 Department of Health and Human Services,Centers for Medicare and Medicaid Services,wms-mmdl.cms.gov,Filter
 Department of Health and Human Services,Centers for Medicare and Medicaid Services,zone-impl.cms.gov,"Filter,Status Code"
@@ -11060,7 +11060,7 @@ Department of Health and Human Services,Food and Drug Administration,hfpappexter
 Department of Health and Human Services,Food and Drug Administration,icam-mfa-api.fda.gov,"Filter,Status Code"
 Department of Health and Human Services,Food and Drug Administration,icam-mfa-api.preprod.fda.gov,Status Code
 Department of Health and Human Services,Food and Drug Administration,itacs.fda.gov,"Filter,Redirect,Status Code"
-Department of Health and Human Services,Food and Drug Administration,labels.fda.gov,"Filter,Status Code"
+Department of Health and Human Services,Food and Drug Administration,labels.fda.gov,Filter
 Department of Health and Human Services,Food and Drug Administration,mdsap.fda.gov,"Filter,Redirect"
 Department of Health and Human Services,Food and Drug Administration,medsun.fda.gov,Filter
 Department of Health and Human Services,Food and Drug Administration,mpris.fda.gov,"Filter,Status Code"
@@ -11091,7 +11091,6 @@ Department of Health and Human Services,Food and Drug Administration,preprod.fda
 Department of Health and Human Services,Food and Drug Administration,purplebooksearch.fda.gov,"Filter,Status Code"
 Department of Health and Human Services,Food and Drug Administration,remote.fda.gov,Redirect
 Department of Health and Human Services,Food and Drug Administration,safetyreporting.fda.gov,Filter
-Department of Health and Human Services,Food and Drug Administration,safetyreporting.preprod.fda.gov,Status Code
 Department of Health and Human Services,Food and Drug Administration,search.fda.gov,Filter
 Department of Health and Human Services,Food and Drug Administration,ssoext.fda.gov,"Filter,Status Code"
 Department of Health and Human Services,Food and Drug Administration,therealcost.gov,"Filter,Redirect"
@@ -11181,7 +11180,7 @@ Department of Health and Human Services,Health Resources and Services Administra
 Department of Health and Human Services,Health Resources and Services Administration,mchb.tvisdata.hrsa.gov,Filter
 Department of Health and Human Services,Health Resources and Services Administration,mchb.tvisdata.sec.hrsa.gov,"Filter,Status Code"
 Department of Health and Human Services,Health Resources and Services Administration,mchbgrandchallenges.hrsa.gov,"Filter,Status Code"
-Department of Health and Human Services,Health Resources and Services Administration,mchbtvis.hrsa.gov,Filter
+Department of Health and Human Services,Health Resources and Services Administration,mchbtvis.hrsa.gov,"Filter,Redirect"
 Department of Health and Human Services,Health Resources and Services Administration,mchbtvisdatastg02.hrsa.gov,"Filter,Status Code"
 Department of Health and Human Services,Health Resources and Services Administration,mchbtvisdatauat03.hrsa.gov,"Filter,Status Code"
 Department of Health and Human Services,Health Resources and Services Administration,mchbtvisdatauat04.hrsa.gov,"Filter,Status Code"
@@ -11267,7 +11266,6 @@ Department of Health and Human Services,"National Cancer Institute, NIH",applica
 Department of Health and Human Services,"National Cancer Institute, NIH",applications.prevention.cancer.gov,"Filter,Redirect"
 Department of Health and Human Services,"National Cancer Institute, NIH",appliedresearch.cancer.gov,"Filter,Redirect"
 Department of Health and Human Services,"National Cancer Institute, NIH",appshare.cancer.gov,Filter
-Department of Health and Human Services,"National Cancer Institute, NIH",askeagle-qa2.cancer.gov,Filter
 Department of Health and Human Services,"National Cancer Institute, NIH",assays.cancer.gov,"Filter,Redirect"
 Department of Health and Human Services,"National Cancer Institute, NIH",atbcstudy.cancer.gov,Filter
 Department of Health and Human Services,"National Cancer Institute, NIH",avia-abcc.cancer.gov,Filter
@@ -11290,7 +11288,7 @@ Department of Health and Human Services,"National Cancer Institute, NIH",cadsr.c
 Department of Health and Human Services,"National Cancer Institute, NIH",cahub.cancer.gov,"Filter,Redirect"
 Department of Health and Human Services,"National Cancer Institute, NIH",calendar.cancer.gov,"Filter,Redirect"
 Department of Health and Human Services,"National Cancer Institute, NIH",cam.cancer.gov,"Filter,Redirect"
-Department of Health and Human Services,"National Cancer Institute, NIH",cananolab.cancer.gov,"Filter,Redirect"
+Department of Health and Human Services,"National Cancer Institute, NIH",cananolab.cancer.gov,Filter
 Department of Health and Human Services,"National Cancer Institute, NIH",cancer.gov,Filter
 Department of Health and Human Services,"National Cancer Institute, NIH",cancercenters.cancer.gov,Filter
 Department of Health and Human Services,"National Cancer Institute, NIH",cancercontrol.cancer.gov,Filter
@@ -11310,7 +11308,7 @@ Department of Health and Human Services,"National Cancer Institute, NIH",ccct.ca
 Department of Health and Human Services,"National Cancer Institute, NIH",ccdi.cancer.gov,Filter
 Department of Health and Human Services,"National Cancer Institute, NIH",ccgdata.cancer.gov,"Filter,Status Code"
 Department of Health and Human Services,"National Cancer Institute, NIH",ccr.cancer.gov,"Filter,Status Code"
-Department of Health and Human Services,"National Cancer Institute, NIH",ccr2.cancer.gov,"Filter,Status Code"
+Department of Health and Human Services,"National Cancer Institute, NIH",ccr2.cancer.gov,Filter
 Department of Health and Human Services,"National Cancer Institute, NIH",ccrintra.cancer.gov,Filter
 Department of Health and Human Services,"National Cancer Institute, NIH",ccrisktool.cancer.gov,Filter
 Department of Health and Human Services,"National Cancer Institute, NIH",ccrod.cancer.gov,"Filter,Redirect,Status Code"
@@ -11442,7 +11440,7 @@ Department of Health and Human Services,"National Cancer Institute, NIH",hints.c
 Department of Health and Human Services,"National Cancer Institute, NIH",hivmalignancy.cancer.gov,"Filter,Redirect"
 Department of Health and Human Services,"National Cancer Institute, NIH",hivmatch.cancer.gov,"Filter,Redirect"
 Department of Health and Human Services,"National Cancer Institute, NIH",hodgkin.cancer.gov,"Filter,Redirect,Status Code"
-Department of Health and Human Services,"National Cancer Institute, NIH",home.ccr.cancer.gov,"Filter,Redirect,Status Code"
+Department of Health and Human Services,"National Cancer Institute, NIH",home.ccr.cancer.gov,Filter
 Department of Health and Human Services,"National Cancer Institute, NIH",hub-qa2.datacommons.cancer.gov,Filter
 Department of Health and Human Services,"National Cancer Institute, NIH",hub-stage.datacommons.cancer.gov,Status Code
 Department of Health and Human Services,"National Cancer Institute, NIH",hub.datacommons.cancer.gov,Filter
@@ -11759,7 +11757,7 @@ Department of Health and Human Services,National Institutes of Health,archives.n
 Department of Health and Human Services,National Institutes of Health,archives.nih.gov,Filter
 Department of Health and Human Services,National Institutes of Health,arcr.niaaa.nih.gov,Filter
 Department of Health and Human Services,National Institutes of Health,area.nih.gov,Filter
-Department of Health and Human Services,National Institutes of Health,array.nci.nih.gov,"Filter,Redirect,Status Code"
+Department of Health and Human Services,National Institutes of Health,array.nci.nih.gov,Filter
 Department of Health and Human Services,National Institutes of Health,art.csr.nih.gov,Filter
 Department of Health and Human Services,National Institutes of Health,artifactory-prod.wip.ncbi.nlm.nih.gov,Filter
 Department of Health and Human Services,National Institutes of Health,artifactory.niaid.nih.gov,Filter
@@ -11889,7 +11887,6 @@ Department of Health and Human Services,National Institutes of Health,ceb.nlm.ni
 Department of Health and Human Services,National Institutes of Health,cebs-ext.niehs.nih.gov,Filter
 Department of Health and Human Services,National Institutes of Health,cebs.nci.nih.gov,Filter
 Department of Health and Human Services,National Institutes of Health,cebs.niehs.nih.gov,Filter
-Department of Health and Human Services,National Institutes of Health,cebsp10.niehs.nih.gov,Filter
 Department of Health and Human Services,National Institutes of Health,cebsp11.niehs.nih.gov,Filter
 Department of Health and Human Services,National Institutes of Health,cedcd.nci.nih.gov,Filter
 Department of Health and Human Services,National Institutes of Health,centralguid-demo.cit.nih.gov,Redirect
@@ -12552,7 +12549,7 @@ Department of Health and Human Services,National Institutes of Health,melanostru
 Department of Health and Human Services,National Institutes of Health,meshb-prev.nlm.nih.gov,Filter
 Department of Health and Human Services,National Institutes of Health,meshb.nlm.nih.gov,Filter
 Department of Health and Human Services,National Institutes of Health,meshb.wip.nlm.nih.gov,Filter
-Department of Health and Human Services,National Institutes of Health,meshondemand.nlm.nih.gov,Filter
+Department of Health and Human Services,National Institutes of Health,meshondemand.nlm.nih.gov,"Filter,Redirect"
 Department of Health and Human Services,National Institutes of Health,metabolomics-sig.nih.gov,Filter
 Department of Health and Human Services,National Institutes of Health,metagenote.niaid.nih.gov,"Filter,Redirect"
 Department of Health and Human Services,National Institutes of Health,metamap.nlm.nih.gov,Filter
@@ -12585,8 +12582,8 @@ Department of Health and Human Services,National Institutes of Health,mriqc.nimh
 Department of Health and Human Services,National Institutes of Health,mrs-rev.nci.nih.gov,"Filter,Redirect"
 Department of Health and Human Services,National Institutes of Health,mrs.nci.nih.gov,Filter
 Department of Health and Human Services,National Institutes of Health,mscommvault05.ncbi.nlm.nih.gov,"Filter,Status Code"
-Department of Health and Human Services,National Institutes of Health,mticatwhy.nlm.nih.gov,Filter
-Department of Health and Human Services,National Institutes of Health,mtiwhy.nlm.nih.gov,"Filter,Redirect"
+Department of Health and Human Services,National Institutes of Health,mticatwhy.nlm.nih.gov,"Filter,Redirect"
+Department of Health and Human Services,National Institutes of Health,mtiwhy.nlm.nih.gov,Filter
 Department of Health and Human Services,National Institutes of Health,mtrac.nichd.nih.gov,Filter
 Department of Health and Human Services,National Institutes of Health,multiplex.nih.gov,Filter
 Department of Health and Human Services,National Institutes of Health,mwr.obssr.od.nih.gov,"Filter,Status Code"
@@ -12613,7 +12610,7 @@ Department of Health and Human Services,National Institutes of Health,ncbijira.n
 Department of Health and Human Services,National Institutes of Health,nccam.nih.gov,"Filter,Redirect"
 Department of Health and Human Services,National Institutes of Health,nccih.nih.gov,Filter
 Department of Health and Human Services,National Institutes of Health,nccs-remoteaccess.nlm.nih.gov,Filter
-Department of Health and Human Services,National Institutes of Health,ncd.nida.nih.gov,"Filter,Status Code"
+Department of Health and Human Services,National Institutes of Health,ncd.nida.nih.gov,Filter
 Department of Health and Human Services,National Institutes of Health,ncdd.niddk.nih.gov,Filter
 Department of Health and Human Services,National Institutes of Health,ncf.nci.nih.gov,Filter
 Department of Health and Human Services,National Institutes of Health,ncgc.nih.gov,"Filter,Redirect,Status Code"
@@ -12626,7 +12623,7 @@ Department of Health and Human Services,National Institutes of Health,ncimetathe
 Department of Health and Human Services,National Institutes of Health,ncimvn.nci.nih.gov,Filter
 Department of Health and Human Services,National Institutes of Health,ncip.nci.nih.gov,"Filter,Redirect"
 Department of Health and Human Services,National Institutes of Health,ncit.nci.nih.gov,Filter
-Department of Health and Human Services,National Institutes of Health,ncitermform.nci.nih.gov,Filter
+Department of Health and Human Services,National Institutes of Health,ncitermform.nci.nih.gov,"Filter,Redirect"
 Department of Health and Human Services,National Institutes of Health,nciterms.nci.nih.gov,"Filter,Redirect"
 Department of Health and Human Services,National Institutes of Health,ncithesaurus.nci.nih.gov,"Filter,Redirect"
 Department of Health and Human Services,National Institutes of Health,ncrms.niaid.nih.gov,Filter
@@ -12909,7 +12906,7 @@ Department of Health and Human Services,National Institutes of Health,prsint.ncb
 Department of Health and Human Services,National Institutes of Health,pspp.ninds.nih.gov,Filter
 Department of Health and Human Services,National Institutes of Health,ptfcehs.niehs.nih.gov,Filter
 Department of Health and Human Services,National Institutes of Health,pttmsapiqa.niaid.nih.gov,Filter
-Department of Health and Human Services,National Institutes of Health,pttmsservice.niaid.nih.gov,"Filter,Redirect"
+Department of Health and Human Services,National Institutes of Health,pttmsservice.niaid.nih.gov,Filter
 Department of Health and Human Services,National Institutes of Health,pubchem-ncbi-nlm-nih-gov.ezproxy.nihlibrary.nih.gov,Redirect
 Department of Health and Human Services,National Institutes of Health,pubchem.ncbi.nlm.nih.gov,Filter
 Department of Health and Human Services,National Institutes of Health,pubchemblog.ncbi.nlm.nih.gov,"Filter,Redirect"
@@ -13004,7 +13001,7 @@ Department of Health and Human Services,National Institutes of Health,rxterms.nl
 Department of Health and Human Services,National Institutes of Health,s10reports.od.nih.gov,"Filter,Status Code"
 Department of Health and Human Services,National Institutes of Health,safetosleep.nichd.nih.gov,Filter
 Department of Health and Human Services,National Institutes of Health,safety.nichd.nih.gov,Filter
-Department of Health and Human Services,National Institutes of Health,safetyprofiler-ctep.nci.nih.gov,Status Code
+Department of Health and Human Services,National Institutes of Health,safetyprofiler-ctep.nci.nih.gov,"Filter,Status Code"
 Department of Health and Human Services,National Institutes of Health,safetyscreening.ctss.nih.gov,Filter
 Department of Health and Human Services,National Institutes of Health,saliva.nidcr.nih.gov,Filter
 Department of Health and Human Services,National Institutes of Health,salud.nih.gov,"Filter,Status Code"
@@ -13227,12 +13224,12 @@ Department of Health and Human Services,National Institutes of Health,unite.nih.
 Department of Health and Human Services,National Institutes of Health,userregistration.nci.nih.gov,"Filter,Redirect"
 Department of Health and Human Services,National Institutes of Health,usrds-adr.niddk.nih.gov,Filter
 Department of Health and Human Services,National Institutes of Health,uts-green.nlm.nih.gov,Filter
-Department of Health and Human Services,National Institutes of Health,uts-ws.nlm.nih.gov,Status Code
+Department of Health and Human Services,National Institutes of Health,uts-ws.nlm.nih.gov,"Filter,Status Code"
 Department of Health and Human Services,National Institutes of Health,uts.awsint.nlm.nih.gov,Filter
 Department of Health and Human Services,National Institutes of Health,uts.awsprod.nlm.nih.gov,Filter
 Department of Health and Human Services,National Institutes of Health,uts.awsqa.nlm.nih.gov,Filter
 Department of Health and Human Services,National Institutes of Health,uts.nlm.nih.gov,Filter
-Department of Health and Human Services,National Institutes of Health,utslogin.nlm.nih.gov,Status Code
+Department of Health and Human Services,National Institutes of Health,utslogin.nlm.nih.gov,"Filter,Status Code"
 Department of Health and Human Services,National Institutes of Health,uud.ncbi.nlm.nih.gov,"Filter,Status Code"
 Department of Health and Human Services,National Institutes of Health,uvo.nichd.nih.gov,"Filter,Redirect"
 Department of Health and Human Services,National Institutes of Health,vac.niaid.nih.gov,Filter
@@ -13521,7 +13518,7 @@ Department of Health and Human Services,Office of the Secretary of Health and Hu
 Department of Health and Human Services,Office of the Secretary of Health and Human Services,asprowa.hhs.gov,"Filter,Status Code"
 Department of Health and Human Services,Office of the Secretary of Health and Human Services,asprportal.hhs.gov,"Filter,Status Code"
 Department of Health and Human Services,Office of the Secretary of Health and Human Services,asprready.hhs.gov,Filter
-Department of Health and Human Services,Office of the Secretary of Health and Human Services,asprswift.hhs.gov,Filter
+Department of Health and Human Services,Office of the Secretary of Health and Human Services,asprswift.hhs.gov,"Filter,Status Code"
 Department of Health and Human Services,Office of the Secretary of Health and Human Services,asprtfs.hhs.gov,Filter
 Department of Health and Human Services,Office of the Secretary of Health and Human Services,asprtracie.hhs.gov,Filter
 Department of Health and Human Services,Office of the Secretary of Health and Human Services,asprwg.hhs.gov,"Filter,Status Code"
@@ -13582,7 +13579,7 @@ Department of Health and Human Services,Office of the Secretary of Health and Hu
 Department of Health and Human Services,Office of the Secretary of Health and Human Services,eclkc.ohs.acf.hhs.gov,"Filter,Status Code"
 Department of Health and Human Services,Office of the Secretary of Health and Human Services,ecmrs.acf.hhs.gov,"Filter,Status Code"
 Department of Health and Human Services,Office of the Secretary of Health and Human Services,ecquality.acf.hhs.gov,Filter
-Department of Health and Human Services,Office of the Secretary of Health and Human Services,emportal.hhs.gov,Filter
+Department of Health and Human Services,Office of the Secretary of Health and Human Services,emportal.hhs.gov,"Filter,Status Code"
 Department of Health and Human Services,Office of the Secretary of Health and Human Services,empowerprogram.hhs.gov,Filter
 Department of Health and Human Services,Office of the Secretary of Health and Human Services,enterpriseenrollment.hhs.gov,"Filter,Redirect"
 Department of Health and Human Services,Office of the Secretary of Health and Human Services,enterpriseenrollment.partners.aspr.hhs.gov,"Filter,Redirect"
@@ -13624,7 +13621,7 @@ Department of Health and Human Services,Office of the Secretary of Health and Hu
 Department of Health and Human Services,Office of the Secretary of Health and Human Services,hhh-i2-hybrid2.hhs.gov,Filter
 Department of Health and Human Services,Office of the Secretary of Health and Human Services,hhh-i2-hybrid3.hhs.gov,Filter
 Department of Health and Human Services,Office of the Secretary of Health and Human Services,hhs.gov,"Filter,Status Code"
-Department of Health and Human Services,Office of the Secretary of Health and Human Services,hhscap.hhs.gov,Filter
+Department of Health and Human Services,Office of the Secretary of Health and Human Services,hhscap.hhs.gov,"Filter,Status Code"
 Department of Health and Human Services,Office of the Secretary of Health and Human Services,hhscyber.hhs.gov,Filter
 Department of Health and Human Services,Office of the Secretary of Health and Human Services,hhsu.learning.hhs.gov,Filter
 Department of Health and Human Services,Office of the Secretary of Health and Human Services,hipaaqsportal.hhs.gov,Filter
@@ -13678,10 +13675,10 @@ Department of Health and Human Services,Office of the Secretary of Health and Hu
 Department of Health and Human Services,Office of the Secretary of Health and Human Services,millionhearts.hhs.gov,Filter
 Department of Health and Human Services,Office of the Secretary of Health and Human Services,minorityhealth.hhs.gov,Filter
 Department of Health and Human Services,Office of the Secretary of Health and Human Services,moms.gov,"Filter,Status Code"
-Department of Health and Human Services,Office of the Secretary of Health and Human Services,mrc.hhs.gov,Filter
+Department of Health and Human Services,Office of the Secretary of Health and Human Services,mrc.hhs.gov,"Filter,Status Code"
 Department of Health and Human Services,Office of the Secretary of Health and Human Services,msoid.minorityhealth.hhs.gov,"Filter,Redirect"
 Department of Health and Human Services,Office of the Secretary of Health and Human Services,msoid.partners.aspr.hhs.gov,"Filter,Redirect"
-Department of Health and Human Services,Office of the Secretary of Health and Human Services,mysbcx.hhs.gov,Filter
+Department of Health and Human Services,Office of the Secretary of Health and Human Services,mysbcx.hhs.gov,"Filter,Redirect"
 Department of Health and Human Services,Office of the Secretary of Health and Human Services,nccan.acf.hhs.gov,"Filter,Status Code"
 Department of Health and Human Services,Office of the Secretary of Health and Human Services,ncsacw-ta.acf.hhs.gov,"Filter,Status Code"
 Department of Health and Human Services,Office of the Secretary of Health and Human Services,ncsacw.acf.hhs.gov,"Filter,Redirect"
@@ -13789,7 +13786,7 @@ Department of Health and Human Services,Office of the Secretary of Health and Hu
 Department of Health and Human Services,Office of the Secretary of Health and Human Services,strategicplanning.aspe.hhs.gov,Filter
 Department of Health and Human Services,Office of the Secretary of Health and Human Services,submit-mfcu-convictions.oig.hhs.gov,"Filter,Redirect"
 Department of Health and Human Services,Office of the Secretary of Health and Human Services,sv4.oig.hhs.gov,Filter
-Department of Health and Human Services,Office of the Secretary of Health and Human Services,swift.aspr.hhs.gov,Filter
+Department of Health and Human Services,Office of the Secretary of Health and Human Services,swift.aspr.hhs.gov,"Filter,Status Code"
 Department of Health and Human Services,Office of the Secretary of Health and Human Services,syndication.hhs.gov,"Filter,Redirect,Status Code"
 Department of Health and Human Services,Office of the Secretary of Health and Human Services,syndicationadmin.digitalmedia.hhs.gov,Filter
 Department of Health and Human Services,Office of the Secretary of Health and Human Services,tagcloud.digitalmedia.hhs.gov,Filter
@@ -13926,10 +13923,10 @@ Department of Health and Human Services,Substance Abuse and Mental Health Servic
 Department of Health and Human Services,Substance Abuse and Mental Health Services Administration,oas.samhsa.gov,"Filter,Redirect,Status Code"
 Department of Health and Human Services,Substance Abuse and Mental Health Services Administration,otp-extranet.samhsa.gov,"Filter,Status Code"
 Department of Health and Human Services,Substance Abuse and Mental Health Services Administration,pathpdx-learning.samhsa.gov,"Filter,Status Code"
-Department of Health and Human Services,Substance Abuse and Mental Health Services Administration,pathpdx.samhsa.gov,"Filter,Status Code"
+Department of Health and Human Services,Substance Abuse and Mental Health Services Administration,pathpdx.samhsa.gov,Filter
 Department of Health and Human Services,Substance Abuse and Mental Health Services Administration,pdas.samhsa.gov,"Filter,Redirect"
 Department of Health and Human Services,Substance Abuse and Mental Health Services Administration,pepc.samhsa.gov,Filter
-Department of Health and Human Services,Substance Abuse and Mental Health Services Administration,rdas.samhsa.gov,"Filter,Redirect"
+Department of Health and Human Services,Substance Abuse and Mental Health Services Administration,rdas.samhsa.gov,"Filter,Status Code"
 Department of Health and Human Services,Substance Abuse and Mental Health Services Administration,recoverymonth.gov,"Filter,Redirect,Status Code"
 Department of Health and Human Services,Substance Abuse and Mental Health Services Administration,samhsa.gov,"Filter,Status Code"
 Department of Health and Human Services,Substance Abuse and Mental Health Services Administration,snacregister.samhsa.gov,"Filter,Status Code"
@@ -13943,7 +13940,6 @@ Department of Health and Human Services,Substance Abuse and Mental Health Servic
 Department of Health and Human Services,Substance Abuse and Mental Health Services Administration,spars-signin.samhsa.gov,Filter
 Department of Health and Human Services,Substance Abuse and Mental Health Services Administration,spars-sts.samhsa.gov,"Filter,Status Code"
 Department of Health and Human Services,Substance Abuse and Mental Health Services Administration,spars-ta.samhsa.gov,"Filter,Status Code"
-Department of Health and Human Services,Substance Abuse and Mental Health Services Administration,spars-tta.samhsa.gov,"Filter,Status Code"
 Department of Health and Human Services,Substance Abuse and Mental Health Services Administration,spars-ums.samhsa.gov,"Filter,Redirect"
 Department of Health and Human Services,Substance Abuse and Mental Health Services Administration,spars-upload-csat.samhsa.gov,"Filter,Status Code"
 Department of Health and Human Services,Substance Abuse and Mental Health Services Administration,spars.samhsa.gov,"Filter,Status Code"
@@ -14288,7 +14284,7 @@ Department of Homeland Security,Management Directorate,isccompliance.atlas-ext.c
 Department of Homeland Security,Management Directorate,isccompliance.dhs.gov,Filter
 Department of Homeland Security,Management Directorate,iscd-chemsec.dhs.gov,Filter
 Department of Homeland Security,Management Directorate,johnson.tsa.dhs.gov,"Filter,Redirect"
-Department of Homeland Security,Management Directorate,know2protect.gov,"Filter,Redirect"
+Department of Homeland Security,Management Directorate,know2protect.gov,Filter
 Department of Homeland Security,Management Directorate,koi.tsa.dhs.gov,Filter
 Department of Homeland Security,Management Directorate,labconnect.st.dhs.gov,Filter
 Department of Homeland Security,Management Directorate,learn.dhs.gov,"Filter,Redirect"
@@ -14366,7 +14362,7 @@ Department of Homeland Security,Management Directorate,share7.dhs.gov,Filter
 Department of Homeland Security,Management Directorate,share8.dhs.gov,Filter
 Department of Homeland Security,Management Directorate,sharedservices.dhs.gov,"Filter,Status Code"
 Department of Homeland Security,Management Directorate,snow-pub.dhs.gov,"Filter,Status Code"
-Department of Homeland Security,Management Directorate,ss.tvc.tsa.dhs.gov,Status Code
+Department of Homeland Security,Management Directorate,ss.tvc.tsa.dhs.gov,"Filter,Status Code"
 Department of Homeland Security,Management Directorate,staging-dhsprecheck.dhs.gov,Status Code
 Department of Homeland Security,Management Directorate,staging-media.dhs.gov,Status Code
 Department of Homeland Security,Management Directorate,staging-ohss.dhs.gov,Status Code
@@ -14468,7 +14464,7 @@ Department of Homeland Security,U.S. Customs and Border Protection,cbpcomplaints
 Department of Homeland Security,U.S. Customs and Border Protection,cbpworkforce.cbp.gov,Filter
 Department of Homeland Security,U.S. Customs and Border Protection,csms.cbp.gov,Filter
 Department of Homeland Security,U.S. Customs and Border Protection,ctpatregistration.cbp.gov,Filter
-Department of Homeland Security,U.S. Customs and Border Protection,eapallegations.cbp.gov,Filter
+Department of Homeland Security,U.S. Customs and Border Protection,eapallegations.cbp.gov,"Filter,Redirect"
 Department of Homeland Security,U.S. Customs and Border Protection,edit-preview.cbp.gov,Status Code
 Department of Homeland Security,U.S. Customs and Border Protection,edit.cbp.gov,Status Code
 Department of Homeland Security,U.S. Customs and Border Protection,edit.staging.cbp.gov,Status Code
@@ -14666,7 +14662,7 @@ Department of Justice,,ovc.ncjrs.gov,Filter
 Department of Justice,,ovcncvrw.ncjrs.gov,Filter
 Department of Justice,,ovwreview.justice.gov,Filter
 Department of Justice,,paygov.ncjrs.gov,Filter
-Department of Justice,,portal.eoir.justice.gov,"Filter,Status Code"
+Department of Justice,,portal.eoir.justice.gov,Filter
 Department of Justice,,preprod.justice.gov,Status Code
 Department of Justice,,probono.eoir.justice.gov,Filter
 Department of Justice,,prod.justice.gov,Status Code
@@ -14722,7 +14718,7 @@ Department of Justice,"Bureau of Alcohol, Tobacco, Firearms, and Explosives",nes
 Department of Justice,"Bureau of Alcohol, Tobacco, Firearms, and Explosives",nessapp.atf.gov,"Filter,Status Code"
 Department of Justice,"Bureau of Alcohol, Tobacco, Firearms, and Explosives",nessapptest.atf.gov,"Filter,Status Code"
 Department of Justice,"Bureau of Alcohol, Tobacco, Firearms, and Explosives",nesstest.atf.gov,Filter
-Department of Justice,"Bureau of Alcohol, Tobacco, Firearms, and Explosives",regulations.atf.gov,Filter
+Department of Justice,"Bureau of Alcohol, Tobacco, Firearms, and Explosives",regulations.atf.gov,"Filter,Status Code"
 Department of Justice,"Bureau of Alcohol, Tobacco, Firearms, and Explosives",search.atf.gov,Filter
 Department of Justice,"Bureau of Alcohol, Tobacco, Firearms, and Explosives",survey.learnatf.gov,"Filter,Status Code"
 Department of Justice,"Bureau of Alcohol, Tobacco, Firearms, and Explosives",trainingsurvey.learnatf.gov,"Filter,Status Code"
@@ -14738,7 +14734,7 @@ Department of Justice,Civil Rights Division,search.ada.gov,"Filter,Status Code"
 Department of Justice,Civil Rights Division,search.lep.gov,Filter
 Department of Justice,Civil Rights Division,servicemembers.gov,"Filter,Redirect"
 Department of Justice,Civil Rights Division,stg.lep.gov,Status Code
-Department of Justice,Criminal Division,cybercrime.gov,Filter
+Department of Justice,Criminal Division,cybercrime.gov,"Filter,Redirect"
 Department of Justice,"Department of Justice, Civil Division",elderjustice.gov,"Filter,Redirect"
 Department of Justice,"Department of Justice, National Institute of Corrections",beta.nicic.gov,Filter
 Department of Justice,"Department of Justice, National Institute of Corrections",community.nicic.gov,Filter
@@ -14823,7 +14819,7 @@ Department of Justice,Federal Bureau of Investigation,chicago.fbi.gov,"Filter,Re
 Department of Justice,Federal Bureau of Investigation,cincinnati.fbi.gov,"Filter,Redirect,Status Code"
 Department of Justice,Federal Bureau of Investigation,cjis.gov,Filter
 Department of Justice,Federal Bureau of Investigation,cleveland.fbi.gov,"Filter,Redirect,Status Code"
-Department of Justice,Federal Bureau of Investigation,codis.fbi.gov,Filter
+Department of Justice,Federal Bureau of Investigation,codis.fbi.gov,"Filter,Redirect"
 Department of Justice,Federal Bureau of Investigation,columbia.fbi.gov,"Filter,Redirect,Status Code"
 Department of Justice,Federal Bureau of Investigation,csdb-ndcac.fbi.gov,"Filter,Redirect"
 Department of Justice,Federal Bureau of Investigation,cve.fbi.gov,"Filter,Status Code"
@@ -14922,7 +14918,7 @@ Department of Justice,Federal Bureau of Prisons,r3mx.bop.gov,Filter
 Department of Justice,Federal Bureau of Prisons,volunteer.reentry.gov,Filter
 Department of Justice,Institute for Intergovernmental Research,28cfr.ncirc.gov,Filter
 Department of Justice,Institute for Intergovernmental Research,ncirc.gov,"Filter,Redirect"
-Department of Justice,Institute for Intergovernmental Research,nsi.ncirc.gov,"Filter,Redirect"
+Department of Justice,Institute for Intergovernmental Research,nsi.ncirc.gov,Filter
 Department of Justice,Institute for Intergovernmental Research,sharingsystems.ncirc.gov,"Filter,Redirect"
 Department of Justice,Internet Crime Complaint Center,bec.ic3.gov,"Filter,Redirect"
 Department of Justice,Internet Crime Complaint Center,breachforums.ic3.gov,Filter
@@ -15417,7 +15413,7 @@ Department of Labor,,vets4212.dol.gov,Filter
 Department of Labor,,wagehour.dol.gov,"Filter,Status Code"
 Department of Labor,,wdr.doleta.gov,Filter
 Department of Labor,,webapps.dol.gov,"Filter,Status Code"
-Department of Labor,,whatcanyoudocampaign.gov,Filter
+Department of Labor,,whatcanyoudocampaign.gov,"Filter,Status Code"
 Department of Labor,,whistleblowers.gov,"Filter,Status Code"
 Department of Labor,,whistleblowers.prod.pace.dol.gov,"Filter,Status Code"
 Department of Labor,,whistleblowers.staging.pace.dol.gov,Status Code
@@ -15714,7 +15710,6 @@ Department of State,Bureau of Global Public Affairs,amspaces.state.gov,"Filter,R
 Department of State,Bureau of Global Public Affairs,amview.japan.usembassy.gov,Filter
 Department of State,Bureau of Global Public Affairs,analytics.america.gov,Filter
 Department of State,Bureau of Global Public Affairs,ao.edit.usembassy.gov,Filter
-Department of State,Bureau of Global Public Affairs,ao.mwp.usembassy.gov,"Filter,Redirect"
 Department of State,Bureau of Global Public Affairs,ao.usembassy.gov,Filter
 Department of State,Bureau of Global Public Affairs,aoprals.state.gov,"Filter,Redirect"
 Department of State,Bureau of Global Public Affairs,ar.edit.usembassy.gov,Filter
@@ -15797,6 +15792,7 @@ Department of State,Bureau of Global Public Affairs,calist.state.gov,Filter
 Department of State,Bureau of Global Public Affairs,campususa.edit.america.gov,Filter
 Department of State,Bureau of Global Public Affairs,caprovservice.state.gov,"Filter,Redirect,Status Code"
 Department of State,Bureau of Global Public Affairs,careers.state.gov,"Filter,Status Code"
+Department of State,Bureau of Global Public Affairs,caservices.state.gov,Filter
 Department of State,Bureau of Global Public Affairs,cd.edit.usembassy.gov,Filter
 Department of State,Bureau of Global Public Affairs,cd.usembassy.gov,Filter
 Department of State,Bureau of Global Public Affairs,ceac.state.gov,"Filter,Status Code"
@@ -15816,7 +15812,6 @@ Department of State,Bureau of Global Public Affairs,ci.edit.usembassy.gov,Filter
 Department of State,Bureau of Global Public Affairs,ci.history.state.gov,"Filter,Redirect"
 Department of State,Bureau of Global Public Affairs,ci.usembassy.gov,Filter
 Department of State,Bureau of Global Public Affairs,cl.edit.usembassy.gov,Filter
-Department of State,Bureau of Global Public Affairs,cl.mwp.usembassy.gov,"Filter,Redirect"
 Department of State,Bureau of Global Public Affairs,cl.usembassy.gov,Filter
 Department of State,Bureau of Global Public Affairs,cm.edit.usembassy.gov,Filter
 Department of State,Bureau of Global Public Affairs,cm.usembassy.gov,Filter
@@ -15880,6 +15875,7 @@ Department of State,Bureau of Global Public Affairs,ec.mwp.usembassy.gov,"Filter
 Department of State,Bureau of Global Public Affairs,ec.usembassy.gov,Filter
 Department of State,Bureau of Global Public Affairs,eca.state.gov,"Filter,Redirect"
 Department of State,Bureau of Global Public Affairs,ecuador.usembassy.gov,Filter
+Department of State,Bureau of Global Public Affairs,edit.state.gov,Redirect
 Department of State,Bureau of Global Public Affairs,educationusa.state.gov,Filter
 Department of State,Bureau of Global Public Affairs,ee.edit.usembassy.gov,Filter
 Department of State,Bureau of Global Public Affairs,ee.usembassy.gov,Filter
@@ -15979,7 +15975,6 @@ Department of State,Bureau of Global Public Affairs,icao-mission.edit.usembassy.
 Department of State,Bureau of Global Public Affairs,icao.usmission.gov,Filter
 Department of State,Bureau of Global Public Affairs,ict.state.gov,Filter
 Department of State,Bureau of Global Public Affairs,id.edit.usembassy.gov,Filter
-Department of State,Bureau of Global Public Affairs,id.mwp.usembassy.gov,"Filter,Redirect"
 Department of State,Bureau of Global Public Affairs,id.usembassy.gov,Filter
 Department of State,Bureau of Global Public Affairs,identix.state.gov,"Filter,Status Code"
 Department of State,Bureau of Global Public Affairs,ie.edit.usembassy.gov,Filter
@@ -16302,7 +16297,7 @@ Department of State,Bureau of Global Public Affairs,touchbase.state.gov,Filter
 Department of State,Bureau of Global Public Affairs,tour.diplomaticrooms.state.gov,Filter
 Department of State,Bureau of Global Public Affairs,tr.edit.usembassy.gov,Filter
 Department of State,Bureau of Global Public Affairs,tr.usembassy.gov,Filter
-Department of State,Bureau of Global Public Affairs,training.state.gov,Filter
+Department of State,Bureau of Global Public Affairs,training.state.gov,"Filter,Redirect"
 Department of State,Bureau of Global Public Affairs,training.usembassy.gov,Filter
 Department of State,Bureau of Global Public Affairs,training1.training.usembassy.gov,Filter
 Department of State,Bureau of Global Public Affairs,training10.training.usembassy.gov,Filter
@@ -16421,8 +16416,8 @@ Department of Transportation,,borderplanning.fhwa.dot.gov,Filter
 Department of Transportation,,bridge.flhd.fhwa.dot.gov,Filter
 Department of Transportation,,bts.dot.gov,Filter
 Department of Transportation,,cbi.nhtsa.dot.gov,Filter
-Department of Transportation,,cbiuser.nhtsa.dot.gov,"Filter,Redirect"
-Department of Transportation,,cbiuserapi.nhtsa.dot.gov,Status Code
+Department of Transportation,,cbiuser.nhtsa.dot.gov,Filter
+Department of Transportation,,cbiuserapi.nhtsa.dot.gov,"Filter,Status Code"
 Department of Transportation,,cdan.dot.gov,"Filter,Status Code"
 Department of Transportation,,cdlis.dot.gov,Filter
 Department of Transportation,,chat.seavision.volpe.dot.gov,Filter
@@ -16455,7 +16450,7 @@ Department of Transportation,,dot.gov,"Filter,Status Code"
 Department of Transportation,,dp.dot.gov,Filter
 Department of Transportation,,eas.dot.gov,Filter
 Department of Transportation,,editchecks.cdan.dot.gov,"Filter,Redirect"
-Department of Transportation,,edtadmin.cdan.dot.gov,"Filter,Redirect"
+Department of Transportation,,edtadmin.cdan.dot.gov,Filter
 Department of Transportation,,edtservice.cdan.dot.gov,Filter
 Department of Transportation,,eebacs.fhwa.dot.gov,Filter
 Department of Transportation,,eld.fmcsa.dot.gov,Filter
@@ -16722,7 +16717,7 @@ Department of Transportation,Federal Aviation Administration,ame.cami.jccbi.gov,
 Department of Transportation,Federal Aviation Administration,amsrvs.registry.faa.gov,Filter
 Department of Transportation,Federal Aviation Administration,aosc.faa.gov,Filter
 Department of Transportation,Federal Aviation Administration,aovcdod.faa.gov,"Filter,Status Code"
-Department of Transportation,Federal Aviation Administration,api.faa.gov,Filter
+Department of Transportation,Federal Aviation Administration,api.faa.gov,"Filter,Redirect"
 Department of Transportation,Federal Aviation Administration,archive.faa.gov,"Filter,Redirect"
 Department of Transportation,Federal Aviation Administration,ash.faa.gov,"Filter,Redirect,Status Code"
 Department of Transportation,Federal Aviation Administration,ashapps.faa.gov,Filter
@@ -16912,6 +16907,7 @@ Department of Transportation,National Highway Traffic Safety Administration,port
 Department of Transportation,National Highway Traffic Safety Administration,resourcecenter.911.gov,"Filter,Redirect,Status Code"
 Department of Transportation,National Highway Traffic Safety Administration,safercar.gov,"Filter,Status Code"
 Department of Transportation,National Highway Traffic Safety Administration,safertruck.gov,"Filter,Status Code"
+Department of Transportation,National Highway Traffic Safety Administration,static.nhtsa.gov,Filter
 Department of Transportation,National Highway Traffic Safety Administration,stg-dredata.nhtsa.gov,Filter
 Department of Transportation,National Highway Traffic Safety Administration,stg-nstrc.nhtsa.gov,Filter
 Department of Transportation,National Highway Traffic Safety Administration,stnw.nhtsa.gov,"Filter,Status Code"
@@ -17042,7 +17038,7 @@ Department of Veterans Affairs,"Office of Information and Technology, IT Operati
 Department of Veterans Affairs,"Office of Information and Technology, IT Operations and Services (ITOPS)",csp.va.gov,Filter
 Department of Veterans Affairs,"Office of Information and Technology, IT Operations and Services (ITOPS)",dailyburialschedule.cem.va.gov,Filter
 Department of Veterans Affairs,"Office of Information and Technology, IT Operations and Services (ITOPS)",danville.va.gov,Filter
-Department of Veterans Affairs,"Office of Information and Technology, IT Operations and Services (ITOPS)",das-sqa.va.gov,Status Code
+Department of Veterans Affairs,"Office of Information and Technology, IT Operations and Services (ITOPS)",das-sqa.va.gov,"Filter,Status Code"
 Department of Veterans Affairs,"Office of Information and Technology, IT Operations and Services (ITOPS)",das-test.va.gov,Status Code
 Department of Veterans Affairs,"Office of Information and Technology, IT Operations and Services (ITOPS)",data.va.gov,Filter
 Department of Veterans Affairs,"Office of Information and Technology, IT Operations and Services (ITOPS)",dayton.va.gov,Filter
@@ -17084,7 +17080,7 @@ Department of Veterans Affairs,"Office of Information and Technology, IT Operati
 Department of Veterans Affairs,"Office of Information and Technology, IT Operations and Services (ITOPS)",fresno.va.gov,Filter
 Department of Veterans Affairs,"Office of Information and Technology, IT Operations and Services (ITOPS)",fsc.va.gov,Filter
 Department of Veterans Affairs,"Office of Information and Technology, IT Operations and Services (ITOPS)",fss.va.gov,"Filter,Redirect"
-Department of Veterans Affairs,"Office of Information and Technology, IT Operations and Services (ITOPS)",gibill.va.gov,Filter
+Department of Veterans Affairs,"Office of Information and Technology, IT Operations and Services (ITOPS)",gibill.va.gov,"Filter,Redirect"
 Department of Veterans Affairs,"Office of Information and Technology, IT Operations and Services (ITOPS)",grandjunction.va.gov,Filter
 Department of Veterans Affairs,"Office of Information and Technology, IT Operations and Services (ITOPS)",gravelocator.cem.va.gov,Filter
 Department of Veterans Affairs,"Office of Information and Technology, IT Operations and Services (ITOPS)",green.va.gov,"Filter,Redirect"
@@ -17745,7 +17741,7 @@ Department of the Interior,United States Fish and Wildlife Service,bozemanfishhe
 Department of the Interior,United States Fish and Wildlife Service,bozemanfishtech.fws.gov,"Filter,Redirect"
 Department of the Interior,United States Fish and Wildlife Service,breton.fws.gov,"Filter,Redirect,Status Code"
 Department of the Interior,United States Fish and Wildlife Service,bridgespm.fws.gov,Filter
-Department of the Interior,United States Fish and Wildlife Service,brownspark.fws.gov,"Filter,Redirect"
+Department of the Interior,United States Fish and Wildlife Service,brownspark.fws.gov,Filter
 Department of the Interior,United States Fish and Wildlife Service,budget.fws.gov,"Filter,Redirect"
 Department of the Interior,United States Fish and Wildlife Service,cacheriver.fws.gov,"Filter,Redirect"
 Department of the Interior,United States Fish and Wildlife Service,canaanvalley.fws.gov,"Filter,Status Code"
@@ -17770,12 +17766,12 @@ Department of the Interior,United States Fish and Wildlife Service,cloud-ica.fws
 Department of the Interior,United States Fish and Wildlife Service,cloud-west-mobile.fws.gov,Filter
 Department of the Interior,United States Fish and Wildlife Service,cmr.fws.gov,"Filter,Redirect"
 Department of the Interior,United States Fish and Wildlife Service,coastal.fws.gov,"Filter,Redirect"
-Department of the Interior,United States Fish and Wildlife Service,coleman.fws.gov,"Filter,Redirect"
+Department of the Interior,United States Fish and Wildlife Service,coleman.fws.gov,Filter
 Department of the Interior,United States Fish and Wildlife Service,coloradofishandwildlife.fws.gov,"Filter,Redirect"
 Department of the Interior,United States Fish and Wildlife Service,coloradopartners.fws.gov,"Filter,Redirect,Status Code"
 Department of the Interior,United States Fish and Wildlife Service,coloradoriverrecovery.fws.gov,"Filter,Redirect,Status Code"
 Department of the Interior,United States Fish and Wildlife Service,columbiarefuge.fws.gov,"Filter,Redirect,Status Code"
-Department of the Interior,United States Fish and Wildlife Service,columbiariver.fws.gov,Filter
+Department of the Interior,United States Fish and Wildlife Service,columbiariver.fws.gov,"Filter,Redirect,Status Code"
 Department of the Interior,United States Fish and Wildlife Service,conservationpartnerships.fws.gov,"Filter,Redirect,Status Code"
 Department of the Interior,United States Fish and Wildlife Service,contracts.fws.gov,"Filter,Redirect,Status Code"
 Department of the Interior,United States Fish and Wildlife Service,cookeville.fws.gov,"Filter,Redirect"
@@ -17820,7 +17816,7 @@ Department of the Interior,United States Fish and Wildlife Service,egmontkey.fws
 Department of the Interior,United States Fish and Wildlife Service,endangered.fws.gov,Filter
 Department of the Interior,United States Fish and Wildlife Service,ennis.fws.gov,"Filter,Redirect"
 Department of the Interior,United States Fish and Wildlife Service,epermits.fws.gov,"Filter,Redirect"
-Department of the Interior,United States Fish and Wildlife Service,erie.fws.gov,Filter
+Department of the Interior,United States Fish and Wildlife Service,erie.fws.gov,"Filter,Redirect"
 Department of the Interior,United States Fish and Wildlife Service,eufaula.fws.gov,"Filter,Redirect"
 Department of the Interior,United States Fish and Wildlife Service,faq.fws.gov,"Filter,Redirect,Status Code"
 Department of the Interior,United States Fish and Wildlife Service,fawiki.fws.gov,Filter
@@ -17850,7 +17846,7 @@ Department of the Interior,United States Fish and Wildlife Service,gorgefish.fws
 Department of the Interior,United States Fish and Wildlife Service,grandbay.fws.gov,"Filter,Redirect,Status Code"
 Department of the Interior,United States Fish and Wildlife Service,grandcote.fws.gov,"Filter,Redirect,Status Code"
 Department of the Interior,United States Fish and Wildlife Service,grandjunctionfishandwildlife.fws.gov,"Filter,Redirect"
-Department of the Interior,United States Fish and Wildlife Service,grants.fws.gov,Filter
+Department of the Interior,United States Fish and Wildlife Service,grants.fws.gov,"Filter,Redirect"
 Department of the Interior,United States Fish and Wildlife Service,graysharbor.fws.gov,"Filter,Redirect,Status Code"
 Department of the Interior,United States Fish and Wildlife Service,greatdismalswamp.fws.gov,"Filter,Redirect,Status Code"
 Department of the Interior,United States Fish and Wildlife Service,greatmeadows.fws.gov,"Filter,Redirect,Status Code"
@@ -17887,7 +17883,7 @@ Department of the Interior,United States Fish and Wildlife Service,ifw7asm-orcld
 Department of the Interior,United States Fish and Wildlife Service,ifw9d-redirect.fws.gov,Filter
 Department of the Interior,United States Fish and Wildlife Service,ifw9r-redirect.fws.gov,Filter
 Department of the Interior,United States Fish and Wildlife Service,ifw9res-nets01-vip3.fws.gov,Filter
-Department of the Interior,United States Fish and Wildlife Service,images.fws.gov,"Filter,Redirect"
+Department of the Interior,United States Fish and Wildlife Service,images.fws.gov,Filter
 Department of the Interior,United States Fish and Wildlife Service,info.fws.gov,Filter
 Department of the Interior,United States Fish and Wildlife Service,informationquality.fws.gov,"Filter,Redirect"
 Department of the Interior,United States Fish and Wildlife Service,innoko.fws.gov,"Filter,Redirect"
@@ -17899,7 +17895,7 @@ Department of the Interior,United States Fish and Wildlife Service,ipacd.ecosphe
 Department of the Interior,United States Fish and Wildlife Service,irm.fws.gov,"Filter,Redirect,Status Code"
 Department of the Interior,United States Fish and Wildlife Service,iroquoisnwr.fws.gov,"Filter,Redirect"
 Department of the Interior,United States Fish and Wildlife Service,izembek.fws.gov,"Filter,Redirect"
-Department of the Interior,United States Fish and Wildlife Service,jclarksalyer.fws.gov,Filter
+Department of the Interior,United States Fish and Wildlife Service,jclarksalyer.fws.gov,"Filter,Redirect"
 Department of the Interior,United States Fish and Wildlife Service,jobs.fws.gov,"Filter,Redirect"
 Department of the Interior,United States Fish and Wildlife Service,kansaspartners.fws.gov,"Filter,Redirect,Status Code"
 Department of the Interior,United States Fish and Wildlife Service,kanuti.fws.gov,"Filter,Redirect"
@@ -17929,7 +17925,7 @@ Department of the Interior,United States Fish and Wildlife Service,leavenworth.f
 Department of the Interior,United States Fish and Wildlife Service,leemetcalf.fws.gov,"Filter,Redirect"
 Department of the Interior,United States Fish and Wildlife Service,lemis.fws.gov,Filter
 Department of the Interior,United States Fish and Wildlife Service,lemistraining.fws.gov,Filter
-Department of the Interior,United States Fish and Wildlife Service,library.fws.gov,"Filter,Redirect"
+Department of the Interior,United States Fish and Wildlife Service,library.fws.gov,Filter
 Department of the Interior,United States Fish and Wildlife Service,littlependoreille.fws.gov,"Filter,Redirect"
 Department of the Interior,United States Fish and Wildlife Service,lmre.fws.gov,"Filter,Redirect,Status Code"
 Department of the Interior,United States Fish and Wildlife Service,longisland.fws.gov,"Filter,Redirect,Status Code"
@@ -17951,13 +17947,13 @@ Department of the Interior,United States Fish and Wildlife Service,malheur.fws.g
 Department of the Interior,United States Fish and Wildlife Service,mammothspring.fws.gov,"Filter,Redirect"
 Department of the Interior,United States Fish and Wildlife Service,manrecovteam.fws.gov,"Filter,Redirect,Status Code"
 Department of the Interior,United States Fish and Wildlife Service,manteowildlife.fws.gov,"Filter,Redirect,Status Code"
-Department of the Interior,United States Fish and Wildlife Service,maraisdescygnes.fws.gov,Filter
+Department of the Interior,United States Fish and Wildlife Service,maraisdescygnes.fws.gov,"Filter,Redirect"
 Department of the Interior,United States Fish and Wildlife Service,marktrail.fws.gov,"Filter,Redirect,Status Code"
 Department of the Interior,United States Fish and Wildlife Service,marylandfisheries.fws.gov,"Filter,Redirect"
 Department of the Interior,United States Fish and Wildlife Service,mashpee.fws.gov,"Filter,Redirect,Status Code"
 Department of the Interior,United States Fish and Wildlife Service,massasoit.fws.gov,"Filter,Redirect,Status Code"
 Department of the Interior,United States Fish and Wildlife Service,mathewsbrake.fws.gov,"Filter,Redirect,Status Code"
-Department of the Interior,United States Fish and Wildlife Service,mattamuskeet.fws.gov,"Filter,Redirect"
+Department of the Interior,United States Fish and Wildlife Service,mattamuskeet.fws.gov,Filter
 Department of the Interior,United States Fish and Wildlife Service,mbdcapps.fws.gov,"Filter,Redirect"
 Department of the Interior,United States Fish and Wildlife Service,medicinelake.fws.gov,"Filter,Redirect"
 Department of the Interior,United States Fish and Wildlife Service,memphiswildlife.fws.gov,"Filter,Redirect,Status Code"
@@ -17971,7 +17967,7 @@ Department of the Interior,United States Fish and Wildlife Service,missisquoi.fw
 Department of the Interior,United States Fish and Wildlife Service,mississippisandhillcrane.fws.gov,"Filter,Redirect"
 Department of the Interior,United States Fish and Wildlife Service,missouririverfishandwildlife.fws.gov,"Filter,Redirect"
 Department of the Interior,United States Fish and Wildlife Service,modoc.fws.gov,"Filter,Redirect,Status Code"
-Department of the Interior,United States Fish and Wildlife Service,monomoy.fws.gov,Filter
+Department of the Interior,United States Fish and Wildlife Service,monomoy.fws.gov,"Filter,Redirect"
 Department of the Interior,United States Fish and Wildlife Service,montanafieldoffice.fws.gov,"Filter,Redirect"
 Department of the Interior,United States Fish and Wildlife Service,montanafishandwildlife.fws.gov,"Filter,Redirect"
 Department of the Interior,United States Fish and Wildlife Service,montanapartners.fws.gov,"Filter,Redirect,Status Code"
@@ -18019,7 +18015,7 @@ Department of the Interior,United States Fish and Wildlife Service,offices.fws.g
 Department of the Interior,United States Fish and Wildlife Service,ohioriverislands.fws.gov,"Filter,Redirect,Status Code"
 Department of the Interior,United States Fish and Wildlife Service,okefenokee.fws.gov,"Filter,Redirect"
 Department of the Interior,United States Fish and Wildlife Service,olympiafishhealth.fws.gov,"Filter,Redirect,Status Code"
-Department of the Interior,United States Fish and Wildlife Service,orangeburg.fws.gov,"Filter,Redirect"
+Department of the Interior,United States Fish and Wildlife Service,orangeburg.fws.gov,Filter
 Department of the Interior,United States Fish and Wildlife Service,oregoncoast.fws.gov,"Filter,Redirect,Status Code"
 Department of the Interior,United States Fish and Wildlife Service,oregonfwo.fws.gov,"Filter,Redirect"
 Department of the Interior,United States Fish and Wildlife Service,ouray.fws.gov,"Filter,Redirect,Status Code"
@@ -18038,7 +18034,7 @@ Department of the Interior,United States Fish and Wildlife Service,patuxent.fws.
 Department of the Interior,United States Fish and Wildlife Service,pdm.fws.gov,"Filter,Redirect,Status Code"
 Department of the Interior,United States Fish and Wildlife Service,peaisland.fws.gov,"Filter,Redirect"
 Department of the Interior,United States Fish and Wildlife Service,peedee.fws.gov,"Filter,Redirect"
-Department of the Interior,United States Fish and Wildlife Service,pelicanisland.fws.gov,"Filter,Redirect"
+Department of the Interior,United States Fish and Wildlife Service,pelicanisland.fws.gov,Filter
 Department of the Interior,United States Fish and Wildlife Service,permits.fws.gov,"Filter,Redirect"
 Department of the Interior,United States Fish and Wildlife Service,petitmanan.fws.gov,"Filter,Redirect,Status Code"
 Department of the Interior,United States Fish and Wildlife Service,picard.fws.gov,"Filter,Redirect,Status Code"
@@ -18058,7 +18054,7 @@ Department of the Interior,United States Fish and Wildlife Service,r5gomp.fws.go
 Department of the Interior,United States Fish and Wildlife Service,r6.fws.gov,"Filter,Redirect"
 Department of the Interior,United States Fish and Wildlife Service,rachelcarson.fws.gov,"Filter,Redirect"
 Department of the Interior,United States Fish and Wildlife Service,rainwater.fws.gov,"Filter,Redirect,Status Code"
-Department of the Interior,United States Fish and Wildlife Service,rcwrecovery.fws.gov,Filter
+Department of the Interior,United States Fish and Wildlife Service,rcwrecovery.fws.gov,"Filter,Redirect"
 Department of the Interior,United States Fish and Wildlife Service,realty.fws.gov,"Filter,Redirect"
 Department of the Interior,United States Fish and Wildlife Service,redbluff.fws.gov,"Filter,Redirect,Status Code"
 Department of the Interior,United States Fish and Wildlife Service,redrocks.fws.gov,"Filter,Redirect"
@@ -18081,7 +18077,7 @@ Department of the Interior,United States Fish and Wildlife Service,saintcatherin
 Department of the Interior,United States Fish and Wildlife Service,saintmarks.fws.gov,"Filter,Redirect"
 Department of the Interior,United States Fish and Wildlife Service,saintvincent.fws.gov,"Filter,Redirect"
 Department of the Interior,United States Fish and Wildlife Service,salmonofthewest.fws.gov,"Filter,Redirect,Status Code"
-Department of the Interior,United States Fish and Wildlife Service,saltonsea.fws.gov,Filter
+Department of the Interior,United States Fish and Wildlife Service,saltonsea.fws.gov,"Filter,Redirect"
 Department of the Interior,United States Fish and Wildlife Service,saltplains.fws.gov,"Filter,Redirect"
 Department of the Interior,United States Fish and Wildlife Service,samigbird.fws.gov,Filter
 Department of the Interior,United States Fish and Wildlife Service,samms.fws.gov,Filter
@@ -18091,7 +18087,7 @@ Department of the Interior,United States Fish and Wildlife Service,sandiegorefug
 Department of the Interior,United States Fish and Wildlife Service,sandlake.fws.gov,"Filter,Redirect"
 Department of the Interior,United States Fish and Wildlife Service,sanluis.fws.gov,"Filter,Redirect,Status Code"
 Department of the Interior,United States Fish and Wildlife Service,santee.fws.gov,"Filter,Redirect"
-Department of the Interior,United States Fish and Wildlife Service,saratoga.fws.gov,Filter
+Department of the Interior,United States Fish and Wildlife Service,saratoga.fws.gov,"Filter,Redirect"
 Department of the Interior,United States Fish and Wildlife Service,sautacave.fws.gov,"Filter,Redirect"
 Department of the Interior,United States Fish and Wildlife Service,savannah.fws.gov,"Filter,Redirect,Status Code"
 Department of the Interior,United States Fish and Wildlife Service,science.fws.gov,"Filter,Redirect"
@@ -18111,7 +18107,7 @@ Department of the Interior,United States Fish and Wildlife Service,southdakotapa
 Department of the Interior,United States Fish and Wildlife Service,southeast.fws.gov,"Filter,Redirect"
 Department of the Interior,United States Fish and Wildlife Service,southeastlouisiana.fws.gov,Filter
 Department of the Interior,United States Fish and Wildlife Service,southwest.fws.gov,"Filter,Redirect"
-Department of the Interior,United States Fish and Wildlife Service,species.fws.gov,Filter
+Department of the Interior,United States Fish and Wildlife Service,species.fws.gov,"Filter,Redirect"
 Department of the Interior,United States Fish and Wildlife Service,spitsus.fws.gov,Filter
 Department of the Interior,United States Fish and Wildlife Service,sssp.fws.gov,"Filter,Redirect,Status Code"
 Department of the Interior,United States Fish and Wildlife Service,stillwater.fws.gov,"Filter,Redirect,Status Code"
@@ -18273,7 +18269,7 @@ Department of the Interior,United States Geological Survey,crustal.usgs.gov,"Fil
 Department of the Interior,United States Geological Survey,ct.water.usgs.gov,"Filter,Redirect,Status Code"
 Department of the Interior,United States Geological Survey,ct.waterdata.usgs.gov,"Filter,Status Code"
 Department of the Interior,United States Geological Survey,cvo-pahto.wr.usgs.gov,Filter
-Department of the Interior,United States Geological Survey,cvo-valve.wr.usgs.gov,"Filter,Status Code"
+Department of the Interior,United States Geological Survey,cvo-valve.wr.usgs.gov,Filter
 Department of the Interior,United States Geological Survey,dartool.cr.usgs.gov,Filter
 Department of the Interior,United States Geological Survey,dashboard.waterdata.usgs.gov,Filter
 Department of the Interior,United States Geological Survey,data-beta.usgs.gov,Filter
@@ -18644,6 +18640,7 @@ Department of the Interior,United States Geological Survey,sciencebase.usgs.gov,
 Department of the Interior,United States Geological Survey,sd.water.usgs.gov,"Filter,Redirect,Status Code"
 Department of the Interior,United States Geological Survey,sd.waterdata.usgs.gov,"Filter,Status Code"
 Department of the Interior,United States Geological Survey,sergeo.usgs.gov,Filter
+Department of the Interior,United States Geological Survey,services.isis.astrogeology.usgs.gov,Filter
 Department of the Interior,United States Geological Survey,sfbay.wr.usgs.gov,Filter
 Department of the Interior,United States Geological Survey,sfgeo.wr.usgs.gov,"Filter,Redirect,Status Code"
 Department of the Interior,United States Geological Survey,sflthredds.er.usgs.gov,Filter
@@ -18653,12 +18650,12 @@ Department of the Interior,United States Geological Survey,sicarius.wr.usgs.gov,
 Department of the Interior,United States Geological Survey,sigl.wim.usgs.gov,Filter
 Department of the Interior,United States Geological Survey,simon.er.usgs.gov,"Filter,Redirect,Status Code"
 Department of the Interior,United States Geological Survey,siren.fort.usgs.gov,Filter
-Department of the Interior,United States Geological Survey,sofia.er.usgs.gov,"Filter,Status Code"
+Department of the Interior,United States Geological Survey,sofia.er.usgs.gov,Filter
 Department of the Interior,United States Geological Survey,sofia.usgs.gov,"Filter,Status Code"
 Department of the Interior,United States Geological Survey,solves.cr.usgs.gov,"Filter,Redirect,Status Code"
 Department of the Interior,United States Geological Survey,sophia.er.usgs.gov,Filter
 Department of the Interior,United States Geological Survey,soundwaves.er.usgs.gov,"Filter,Redirect,Status Code"
-Department of the Interior,United States Geological Survey,soundwaves.usgs.gov,"Filter,Redirect,Status Code"
+Department of the Interior,United States Geological Survey,soundwaves.usgs.gov,Filter
 Department of the Interior,United States Geological Survey,sparrow.wim.usgs.gov,Filter
 Department of the Interior,United States Geological Survey,speclab.cr.usgs.gov,"Filter,Redirect,Status Code"
 Department of the Interior,United States Geological Survey,ssgic.cr.usgs.gov,Filter
@@ -18978,7 +18975,7 @@ Department of the Treasury,Department of the Treasury - OCIO,appointment.treasur
 Department of the Treasury,Department of the Treasury - OCIO,arc.fiscal.treasury.gov,Filter
 Department of the Treasury,Department of the Treasury - OCIO,arcacc.fiscal.treasury.gov,Filter
 Department of the Treasury,Department of the Treasury - OCIO,bms.fiscal.treasury.gov,Filter
-Department of the Treasury,Department of the Treasury - OCIO,caia-acc.treasury.gov,Filter
+Department of the Treasury,Department of the Treasury - OCIO,caia-acc.treasury.gov,"Filter,Status Code"
 Department of the Treasury,Department of the Treasury - OCIO,caia.treasury.gov,"Filter,Status Code"
 Department of the Treasury,Department of the Treasury - OCIO,ci.tei.treasury.gov,Filter
 Department of the Treasury,Department of the Treasury - OCIO,ci.treasury.gov,Filter
@@ -19073,7 +19070,6 @@ Department of the Treasury,Department of the Treasury - OCIO,tcsc.treasury.gov,F
 Department of the Treasury,Department of the Treasury - OCIO,tcvs.fiscal.treasury.gov,Filter
 Department of the Treasury,Department of the Treasury - OCIO,tei.treasury.gov,"Filter,Redirect"
 Department of the Treasury,Department of the Treasury - OCIO,teiconnect.treasury.gov,"Filter,Redirect"
-Department of the Treasury,Department of the Treasury - OCIO,temp-fiscaldata.treasury.gov,Filter
 Department of the Treasury,Department of the Treasury - OCIO,tfx.treasury.gov,Filter
 Department of the Treasury,Department of the Treasury - OCIO,thenew10.treasury.gov,"Filter,Redirect"
 Department of the Treasury,Department of the Treasury - OCIO,ticdata.treasury.gov,"Filter,Redirect"
@@ -19276,6 +19272,7 @@ Department of the Treasury,Treasury PMO,federation.workplace.gov,Filter
 Department of the Treasury,United States Mint,artists.usmint.gov,Filter
 Department of the Treasury,United States Mint,catalog.usmint.gov,Filter
 Department of the Treasury,United States Mint,click.email.usmint.gov,"Filter,Status Code"
+Department of the Treasury,United States Mint,competition.usmint.gov,Filter
 Department of the Treasury,United States Mint,development.usmint.gov,"Filter,Status Code"
 Department of the Treasury,United States Mint,image.email.usmint.gov,"Filter,Status Code"
 Department of the Treasury,United States Mint,kids.usmint.gov,Filter
@@ -19458,7 +19455,6 @@ Environmental Protection Agency,,icisprodnode.epa.gov,Filter
 Environmental Protection Agency,,icisreportsxi.epa.gov,Filter
 Environmental Protection Agency,,icisreportsxidev.epa.gov,Filter
 Environmental Protection Agency,,icisscan.epa.gov,Filter
-Environmental Protection Agency,,icisstagenode.epa.gov,Status Code
 Environmental Protection Agency,,icistest.epa.gov,"Filter,Redirect"
 Environmental Protection Agency,,iciswsprod.epa.gov,Filter
 Environmental Protection Agency,,iciswstest.epa.gov,Filter
@@ -19569,7 +19565,7 @@ Environmental Protection Agency,,smoke-historical.airnow.gov,Filter
 Environmental Protection Agency,,smoke.airnow.gov,Filter
 Environmental Protection Agency,,sor-scc-api.epa.gov,Filter
 Environmental Protection Agency,,sor.epa.gov,Filter
-Environmental Protection Agency,,sorext.epa.gov,"Filter,Redirect"
+Environmental Protection Agency,,sorext.epa.gov,Filter
 Environmental Protection Agency,,sustainability.gov,Filter
 Environmental Protection Agency,,swcweb.epa.gov,Filter
 Environmental Protection Agency,,tcots.epa.gov,Filter
@@ -19590,7 +19586,7 @@ Environmental Protection Agency,,ves.epa.gov,Filter
 Environmental Protection Agency,,vgpenoi.epa.gov,Filter
 Environmental Protection Agency,,video.epa.gov,Filter
 Environmental Protection Agency,,view.mail.energystar.gov,Filter
-Environmental Protection Agency,,viper.response.epa.gov,"Filter,Redirect"
+Environmental Protection Agency,,viper.response.epa.gov,Filter
 Environmental Protection Agency,,vmcardinal.epa.gov,Filter
 Environmental Protection Agency,,vmroadrunner.epa.gov,Filter
 Environmental Protection Agency,,vsat.epa.gov,Filter
@@ -19602,7 +19598,7 @@ Environmental Protection Agency,,wamweb11gprd.epa.gov,Filter
 Environmental Protection Agency,,wamweb11gstg.epa.gov,Filter
 Environmental Protection Agency,,wasteplan.epa.gov,Filter
 Environmental Protection Agency,,wata.epa.gov,"Filter,Redirect"
-Environmental Protection Agency,,water.epa.gov,Filter
+Environmental Protection Agency,,water.epa.gov,"Filter,Redirect"
 Environmental Protection Agency,,waterqualitydata.epa.gov,Filter
 Environmental Protection Agency,,waterqualitydata.lbd.epa.gov,Filter
 Environmental Protection Agency,,watersgeo.epa.gov,Filter
@@ -19739,7 +19735,7 @@ Executive Office of the President,Office of the United States Trade Representati
 Executive Office of the President,Office of the United States Trade Representative,ustr.gov,Filter
 Executive Office of the President,White House Office,250.gov,Filter
 Executive Office of the President,White House Office,abd.gov,Filter
-Executive Office of the President,White House Office,alien.gov,"Filter,Redirect"
+Executive Office of the President,White House Office,alien.gov,Filter
 Executive Office of the President,White House Office,aliens.gov,"Filter,Redirect"
 Executive Office of the President,White House Office,americabydesign.gov,Filter
 Executive Office of the President,White House Office,app.gov,"Filter,Redirect"
@@ -19837,7 +19833,7 @@ Federal Communications Commission,,dcvdi.fcc.gov,Filter
 Federal Communications Commission,,dirs.fcc.gov,"Filter,Status Code"
 Federal Communications Commission,,docs.fcc.gov,"Filter,Status Code"
 Federal Communications Commission,,ecfsapi-prototype.fcc.gov,Filter
-Federal Communications Commission,,ecfsapi.fcc.gov,Status Code
+Federal Communications Commission,,ecfsapi.fcc.gov,"Filter,Status Code"
 Federal Communications Commission,,enterpriseefiling.fcc.gov,"Filter,Status Code"
 Federal Communications Commission,,esupport.fcc.gov,"Filter,Status Code"
 Federal Communications Commission,,fcc.gov,Filter
@@ -19970,7 +19966,6 @@ Federal Energy Regulatory Commission,,eqrreportviewer.ferc.gov,Filter
 Federal Energy Regulatory Commission,,eqrweb.ferc.gov,Filter
 Federal Energy Regulatory Commission,,etariff.ferc.gov,Filter
 Federal Energy Regulatory Commission,,etariffuat.ferc.gov,Filter
-Federal Energy Regulatory Commission,,facfs-el16webs3.ferc.gov,Filter
 Federal Energy Regulatory Commission,,fdc1s-folwebp1.ferc.gov,Filter
 Federal Energy Regulatory Commission,,ferc.gov,"Filter,Status Code"
 Federal Energy Regulatory Commission,,ferconline.ferc.gov,Filter
@@ -20001,7 +19996,7 @@ Federal Housing Finance Agency,,test.fhfaoig.gov,Redirect
 Federal Housing Finance Agency,,vavpn.fhfa.gov,"Filter,Status Code"
 Federal Housing Finance Agency,,work.fhfa.gov,Filter
 Federal Labor Relations Authority,,efile.flra.gov,Filter
-Federal Labor Relations Authority,,enterpriseregistration.flra.gov,Status Code
+Federal Labor Relations Authority,,enterpriseregistration.flra.gov,"Filter,Status Code"
 Federal Labor Relations Authority,,flra.gov,Filter
 Federal Maritime Commission,,fmc.gov,Filter
 Federal Maritime Commission,,fmc2.fmc.gov,Filter
@@ -20067,8 +20062,8 @@ Federal Trade Commission,,sites.robocall.ftc.gov,Filter
 Federal Trade Commission,,subscribe.ftc.gov,Filter
 Federal Trade Commission,,takeitdown.ftc.gov,Filter
 Federal Trade Commission,,telemarketing.donotcall.gov,Filter
-Federal Trade Commission,,video.ftc.gov,"Filter,Status Code"
-General Services Administration,,asset.gsafleet.gov,Status Code
+Federal Trade Commission,,video.ftc.gov,Filter
+General Services Administration,,asset.gsafleet.gov,"Filter,Status Code"
 General Services Administration,,benefits.gov,"Filter,Redirect"
 General Services Administration,,cdo.gov,"Filter,Redirect"
 General Services Administration,,fcsm.gov,"Filter,Redirect"
@@ -20210,7 +20205,7 @@ General Services Administration,Federal Acquisition Service,derisking-guide.18f.
 General Services Administration,Federal Acquisition Service,design-principles-guide.18f.gov,Filter
 General Services Administration,Federal Acquisition Service,designsystem.digital.gov,Filter
 General Services Administration,Federal Acquisition Service,dev-blog-nrrd.app.cloud.gov,Status Code
-General Services Administration,Federal Acquisition Service,dev.identitysandbox.gov,Status Code
+General Services Administration,Federal Acquisition Service,dev.identitysandbox.gov,Redirect
 General Services Administration,Federal Acquisition Service,developers.login.gov,Filter
 General Services Administration,Federal Acquisition Service,dhatest.ecpic.gov,Filter
 General Services Administration,Federal Acquisition Service,digital-acquisition-playbook.18f.gov,Filter
@@ -20335,7 +20330,7 @@ General Services Administration,Federal Acquisition Service,find.digitalgov.gov,
 General Services Administration,Federal Acquisition Service,find.search.gov,Filter
 General Services Administration,Federal Acquisition Service,firstgov.gov,Filter
 General Services Administration,Federal Acquisition Service,fix-download-link-and-remove-withheld.app.cloud.gov,"Filter,Status Code"
-General Services Administration,Federal Acquisition Service,forms.gov,"Filter,Redirect,Status Code"
+General Services Administration,Federal Acquisition Service,forms.gov,Filter
 General Services Administration,Federal Acquisition Service,fpc.gov,"Filter,Redirect"
 General Services Administration,Federal Acquisition Service,fr.cloud.gov,Filter
 General Services Administration,Federal Acquisition Service,frontend.18f.gov,Filter
@@ -20584,7 +20579,7 @@ General Services Administration,Office of GSA IT,cmls.gsa.gov,Filter
 General Services Administration,Office of GSA IT,cmp.gsa.gov,"Filter,Redirect"
 General Services Administration,Office of GSA IT,coe.gsa.gov,Filter
 General Services Administration,Office of GSA IT,cognos.pbs.gsa.gov,Filter
-General Services Administration,Office of GSA IT,concur.gsa.gov,Filter
+General Services Administration,Office of GSA IT,concur.gsa.gov,"Filter,Redirect"
 General Services Administration,Office of GSA IT,conexus-cert.gsa.gov,Filter
 General Services Administration,Office of GSA IT,conexus.gsa.gov,Filter
 General Services Administration,Office of GSA IT,connect.gsa.gov,Redirect
@@ -20639,7 +20634,7 @@ General Services Administration,Office of GSA IT,fedpay.gss.gsa.gov,Filter
 General Services Administration,Office of GSA IT,fedpayvendor.gsa.gov,Filter
 General Services Administration,Office of GSA IT,fedsim.gsa.gov,Filter
 General Services Administration,Office of GSA IT,fedspecs.gsa.gov,Filter
-General Services Administration,Office of GSA IT,feedback.gsa.gov,Filter
+General Services Administration,Office of GSA IT,feedback.gsa.gov,"Filter,Redirect"
 General Services Administration,Office of GSA IT,filetransfer.fdms.gov,"Filter,Status Code"
 General Services Administration,Office of GSA IT,finance.gsa.gov,"Filter,Redirect"
 General Services Administration,Office of GSA IT,finance.ocfo.gsa.gov,Filter
@@ -20690,7 +20685,7 @@ General Services Administration,Office of GSA IT,hallways.cap.gsa.gov,Filter
 General Services Administration,Office of GSA IT,handbook.tts.gsa.gov,Filter
 General Services Administration,Office of GSA IT,http.fpki.gov,Filter
 General Services Administration,Office of GSA IT,hydra.gsa.gov,"Filter,Redirect"
-General Services Administration,Office of GSA IT,identityequitystudy.gsa.gov,Filter
+General Services Administration,Office of GSA IT,identityequitystudy.gsa.gov,"Filter,Redirect,Status Code"
 General Services Administration,Office of GSA IT,idmanagement.gov,Filter
 General Services Administration,Office of GSA IT,iextportal.pbs.gsa.gov,Filter
 General Services Administration,Office of GSA IT,innovation.gsa.gov,"Filter,Redirect"
@@ -21013,7 +21008,6 @@ National Aeronautics and Space Administration,NASA Office of the Chief Informati
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,artcontest.larc.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,arthurhouhttps.pps.eosdis.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,asdc-geoserver.larc.nasa.gov,Filter
-National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,asfvertex-168853458.auto.earthdatacloud.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,asomb.larc.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,asp-interface.arc.nasa.gov,"Filter,Status Code"
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,asterdb.jpl.nasa.gov,"Filter,Redirect,Status Code"
@@ -21153,7 +21147,6 @@ National Aeronautics and Space Administration,NASA Office of the Chief Informati
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,cryosphere.gsfc.nasa.gov,"Filter,Redirect"
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,cso.nasa.gov,"Filter,Redirect"
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,cubesats.gsfc.nasa.gov,"Filter,Redirect"
-National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,curator-aws.jsc.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,cvsacl.nccs.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,cxfmea-cil.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,cxgmip.nasa.gov,"Filter,Status Code"
@@ -21303,7 +21296,7 @@ National Aeronautics and Space Administration,NASA Office of the Chief Informati
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,exchange.arc.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,exhibits.larc.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,exoplanets.jpl.nasa.gov,"Filter,Status Code"
-National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,exoplanets.nasa.gov,"Filter,Redirect"
+National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,exoplanets.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,exploration.jsc.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,explorationscience.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,explore.jpl.nasa.gov,"Filter,Redirect,Status Code"
@@ -21381,6 +21374,8 @@ National Aeronautics and Space Administration,NASA Office of the Chief Informati
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,ghrsst.jpl.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,gibs-a.earthdata.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,gibs-b.earthdata.nasa.gov,Filter
+National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,gibs-c.earthdata.nasa.gov,Filter
+National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,gibs.earthdata.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,gimms.gsfc.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,gipsy-oasis.jpl.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,gipsy.jpl.nasa.gov,"Filter,Redirect"
@@ -21470,9 +21465,9 @@ National Aeronautics and Space Administration,NASA Office of the Chief Informati
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,gs618-glam1n1.gsfc.nasa.gov,"Filter,Redirect"
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,gs618-glihtl1.ndc.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,gs66-vdclambda.ndc.nasa.gov,Filter
-National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,gs671-sdo5.nascom.nasa.gov,"Filter,Redirect"
+National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,gs671-sdo5.nascom.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,gs671-sdo8.nascom.nasa.gov,"Filter,Redirect"
-National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,gs671-stereodata.nascom.nasa.gov,Filter
+National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,gs671-stereodata.nascom.nasa.gov,"Filter,Redirect"
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,gs671-umbra.nascom.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,gs671-vso.nascom.nasa.gov,"Filter,Redirect"
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,gs671-vso1.nascom.nasa.gov,Filter
@@ -21506,7 +21501,6 @@ National Aeronautics and Space Administration,NASA Office of the Chief Informati
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,heasarcdev.gsfc.nasa.gov,"Filter,Status Code"
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,hefd.nasa.gov,"Filter,Redirect"
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,heliophysics.gsfc.nasa.gov,"Filter,Redirect"
-National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,heliowiki.smce.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,helm.gsfc.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,hera.gsfc.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,herschel.jpl.nasa.gov,Filter
@@ -21570,7 +21564,7 @@ National Aeronautics and Space Administration,NASA Office of the Chief Informati
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,ilrs.cddis.eosdis.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,imagecache.jpl.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,images-admin.nasa.gov,"Filter,Redirect"
-National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,images-assets.nasa.gov,Status Code
+National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,images-assets.nasa.gov,"Filter,Status Code"
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,images.ksc.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,imagescience.jsc.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,imaps.jpl.nasa.gov,Filter
@@ -21718,12 +21712,12 @@ National Aeronautics and Space Administration,NASA Office of the Chief Informati
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,mail02-sc.ndc.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,mail02.ndc.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,map.nasa.gov,Filter
-National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,map1.vis.earthdata.nasa.gov,Redirect
+National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,map1.vis.earthdata.nasa.gov,"Filter,Redirect"
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,map1a.vis.earthdata.nasa.gov,"Filter,Redirect"
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,map1b.vis.earthdata.nasa.gov,"Filter,Redirect"
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,map1c.vis.earthdata.nasa.gov,"Filter,Redirect"
-National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,map2.vis.earthdata.nasa.gov,Redirect
-National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,map2a.vis.earthdata.nasa.gov,Redirect
+National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,map2.vis.earthdata.nasa.gov,"Filter,Redirect"
+National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,map2a.vis.earthdata.nasa.gov,"Filter,Redirect"
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,map2b.vis.earthdata.nasa.gov,"Filter,Redirect"
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,map2c.vis.earthdata.nasa.gov,"Filter,Redirect"
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,maps.jpl.nasa.gov,Filter
@@ -21835,7 +21829,7 @@ National Aeronautics and Space Administration,NASA Office of the Chief Informati
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,nasaartifacts.nasa.gov,"Filter,Redirect"
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,nasadaacs.eos.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,nasaexchange.ksc.nasa.gov,"Filter,Redirect"
-National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,nasascience.nasa.gov,"Filter,Redirect"
+National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,nasascience.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,nasasearch.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,nasatoms.gsfc.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,nasaviz.gsfc.nasa.gov,Filter
@@ -21990,7 +21984,7 @@ National Aeronautics and Space Administration,NASA Office of the Chief Informati
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,pmm.pps.eosdis.nasa.gov,"Filter,Redirect"
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,podaac-tools.jpl.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,podaac-w10n.jpl.nasa.gov,Filter
-National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,polargateways2008.gsfc.nasa.gov,Filter
+National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,polargateways2008.gsfc.nasa.gov,"Filter,Redirect"
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,polartide.gsfc.nasa.gov,"Filter,Status Code"
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,popo.jpl.nasa.gov,"Filter,Redirect"
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,portal.nas.nasa.gov,Filter
@@ -22008,7 +22002,7 @@ National Aeronautics and Space Administration,NASA Office of the Chief Informati
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,prod.nais.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,products.mts.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,prognostics.arc.nasa.gov,"Filter,Redirect"
-National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,prognostics.nasa.gov,Filter
+National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,prognostics.nasa.gov,"Filter,Redirect"
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,progress.nccs.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,propellants.ksc.nasa.gov,"Filter,Redirect"
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,pscischool.jpl.nasa.gov,"Filter,Redirect"
@@ -22189,7 +22183,7 @@ National Aeronautics and Space Administration,NASA Office of the Chief Informati
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,spacemed.nasa.gov,"Filter,Redirect"
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,spaceradiation.jsc.nasa.gov,"Filter,Redirect"
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,spacescience.msfc.nasa.gov,"Filter,Redirect"
-National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,spacescience.nasa.gov,Filter
+National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,spacescience.nasa.gov,"Filter,Redirect"
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,spaceshuttlertf.larc.nasa.gov,"Filter,Redirect,Status Code"
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,spacestationlive.nasa.gov,"Filter,Redirect,Status Code"
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,spacetox.nasa.gov,"Filter,Redirect,Status Code"
@@ -22202,11 +22196,9 @@ National Aeronautics and Space Administration,NASA Office of the Chief Informati
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,sports.larc.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,spotthestation.nasa.gov,"Filter,Redirect"
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,spsweb.jpl.nasa.gov,Filter
-National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,spswebecc.ecc.fltops.jpl.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,ssc.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,ssco.gsfc.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,sscweb-v4.sci.gsfc.nasa.gov,Filter
-National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,sscweb1.sci.gsfc.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,ssd-api.jpl.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,ssed.gsfc.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,sservi-new.ndc.nasa.gov,Filter
@@ -22242,7 +22234,7 @@ National Aeronautics and Space Administration,NASA Office of the Chief Informati
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,support.sit.earthdata.nasa.gov,Status Code
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,survey.ndc.nasa.gov,"Filter,Redirect"
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,svcp.jpl.nasa.gov,"Filter,Status Code"
-National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,swaves.gsfc.nasa.gov,Filter
+National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,swaves.gsfc.nasa.gov,"Filter,Redirect"
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,swc.gsfc.nasa.gov,"Filter,Redirect"
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,swehb.msfc.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,swiftsc.gsfc.nasa.gov,"Filter,Redirect"
@@ -22330,7 +22322,7 @@ National Aeronautics and Space Administration,NASA Office of the Chief Informati
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,vgrmag.gsfc.nasa.gov,"Filter,Redirect"
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,video.ksc.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,virtualtour.larc.nasa.gov,"Filter,Redirect"
-National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,visitorcenterevents.gsfc.nasa.gov,"Filter,Redirect"
+National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,visitorcenterevents.gsfc.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,visual.gsfc.nasa.gov,"Filter,Redirect"
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,vizss.czdt.smce.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,vjsc.russia.nasa.gov,"Filter,Status Code"
@@ -22367,7 +22359,7 @@ National Aeronautics and Space Administration,NASA Office of the Chief Informati
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,winmd.appdat.jsc.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,winmd.ird.nmc.luna.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,winvicar.jpl.nasa.gov,Filter
-National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,wmap.gsfc.nasa.gov,"Filter,Redirect"
+National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,wmap.gsfc.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,wms1.nsstc.nasa.gov,Filter
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,women.nasa.gov,"Filter,Redirect"
 National Aeronautics and Space Administration,NASA Office of the Chief Information Officer,workmanship.gsfc.nasa.gov,Filter
@@ -22720,11 +22712,11 @@ National Transportation Safety Board,,ntsb.gov,Filter
 National Transportation Safety Board,,support.ntsb.gov,Filter
 Northern Border Regional Commission,,nbrc.gov,Filter
 Nuclear Regulatory Commission,,adams-api-developer.nrc.gov,Filter
-Nuclear Regulatory Commission,,adams-api.nrc.gov,Status Code
+Nuclear Regulatory Commission,,adams-api.nrc.gov,"Filter,Status Code"
 Nuclear Regulatory Commission,,adams-search.nrc.gov,Filter
 Nuclear Regulatory Commission,,adams.nrc.gov,Filter
 Nuclear Regulatory Commission,,adamspublic.nrc.gov,"Filter,Status Code"
-Nuclear Regulatory Commission,,adamswebsearch2.nrc.gov,"Redirect,Status Code"
+Nuclear Regulatory Commission,,adamswebsearch2.nrc.gov,"Filter,Redirect,Status Code"
 Nuclear Regulatory Commission,,autodiscover.nrc.gov,Status Code
 Nuclear Regulatory Commission,,ebilling.nrc-gateway.gov,Filter
 Nuclear Regulatory Commission,,edte-gateway1.nrc.gov,Filter
@@ -23074,7 +23066,7 @@ Office of Personnel Management,,jobsearch.usajobs.gov,"Filter,Status Code"
 Office of Personnel Management,,jobview.usajobs.gov,"Filter,Status Code"
 Office of Personnel Management,,kansascity.feb.gov,Filter
 Office of Personnel Management,,lab.opm.gov,Filter
-Office of Personnel Management,,lca.opm.gov,Filter
+Office of Personnel Management,,lca.opm.gov,"Filter,Status Code"
 Office of Personnel Management,,le_nps.usajobs.gov,Filter
 Office of Personnel Management,,leadership.opm.gov,Filter
 Office of Personnel Management,,learningconnection.opm.gov,Filter
@@ -23337,7 +23329,7 @@ Office of Personnel Management,,techearlycareer.usajobs.gov,Filter
 Office of Personnel Management,,techforce.gov,Filter
 Office of Personnel Management,,techtogov.usajobs.gov,"Filter,Redirect"
 Office of Personnel Management,,telework.gov,"Filter,Redirect"
-Office of Personnel Management,,teopf.opm.gov,Filter
+Office of Personnel Management,,teopf.opm.gov,"Filter,Redirect"
 Office of Personnel Management,,test.employeeexpress.gov,Status Code
 Office of Personnel Management,,test.opm.gov,Status Code
 Office of Personnel Management,,testdata.usastaffing.gov,"Filter,Status Code"
@@ -23605,7 +23597,7 @@ Securities and Exchange Commission,,onlineforms-bravo.edgarfiling.sec.gov,Filter
 Securities and Exchange Commission,,onlineforms.edgarfiling.sec.gov,Filter
 Securities and Exchange Commission,,penny.edgarcompany.sec.gov,"Filter,Redirect,Status Code"
 Securities and Exchange Commission,,portal.edgarfiling.sec.gov,Filter
-Securities and Exchange Commission,,reports.adviserinfo.sec.gov,Status Code
+Securities and Exchange Commission,,reports.adviserinfo.sec.gov,"Filter,Status Code"
 Securities and Exchange Commission,,rule19d1.sec.gov,Filter
 Securities and Exchange Commission,,rule19d1stg.sec.gov,"Filter,Redirect,Status Code"
 Securities and Exchange Commission,,sec.gov,"Filter,Status Code"
@@ -23700,14 +23692,14 @@ Social Security Administration,,blog.ssa.gov,"Filter,Redirect"
 Social Security Administration,,choosework.ssa.gov,Filter
 Social Security Administration,,edata.ssa.gov,"Filter,Redirect"
 Social Security Administration,,eme.ssa.gov,"Filter,Redirect"
-Social Security Administration,,etews.ssa.gov,Status Code
+Social Security Administration,,etews.ssa.gov,"Filter,Status Code"
 Social Security Administration,,faq-es.ssa.gov,"Filter,Redirect"
 Social Security Administration,,faq.ssa.gov,"Filter,Redirect"
 Social Security Administration,,foia.ssa.gov,Filter
 Social Security Administration,,hspd12.ssa.gov,"Filter,Redirect,Status Code"
 Social Security Administration,,imain.sspf.ssa.gov,Filter
 Social Security Administration,,inform.ba.ssa.gov,Filter
-Social Security Administration,,intws.ssa.gov,Status Code
+Social Security Administration,,intws.ssa.gov,"Filter,Status Code"
 Social Security Administration,,links.ssa.gov,"Filter,Status Code"
 Social Security Administration,,myaccount.socialsecurity.gov,"Filter,Redirect"
 Social Security Administration,,myaccount.ssa.gov,"Filter,Redirect"
@@ -23730,8 +23722,8 @@ Social Security Administration,,socialsecurity.gov,"Filter,Redirect"
 Social Security Administration,,ssa.gov,Filter
 Social Security Administration,,ssavpn.ssa.gov,Filter
 Social Security Administration,,status.ssa.gov,Filter
-Social Security Administration,,valws.ssa.gov,Status Code
-Social Security Administration,,ws.ssa.gov,Status Code
+Social Security Administration,,valws.ssa.gov,"Filter,Status Code"
+Social Security Administration,,ws.ssa.gov,"Filter,Status Code"
 Social Security Administration,,wwwtest.ssa.gov,Redirect
 Social Security Administration,,yourtickettowork.ssa.gov,Filter
 Social Security Advisory Board,,ssab.gov,Filter
@@ -23750,7 +23742,6 @@ Tennessee Valley Authority,,agile.tva.gov,"Filter,Redirect"
 Tennessee Valley Authority,,agileplaybook.tva.gov,"Filter,Redirect"
 Tennessee Valley Authority,,analytics.tva.gov,"Filter,Redirect"
 Tennessee Valley Authority,,apm.tva.gov,"Filter,Redirect"
-Tennessee Valley Authority,,auth.tva.gov,"Redirect,Status Code"
 Tennessee Valley Authority,,automation.tva.gov,"Filter,Redirect"
 Tennessee Valley Authority,,careers.tva.gov,"Filter,Redirect,Status Code"
 Tennessee Valley Authority,,careersa.tva.gov,"Filter,Redirect,Status Code"
@@ -23759,7 +23750,7 @@ Tennessee Valley Authority,,cloud.tva.gov,"Filter,Redirect"
 Tennessee Valley Authority,,coe.tva.gov,"Filter,Redirect"
 Tennessee Valley Authority,,communityinfohub.tva.gov,Filter
 Tennessee Valley Authority,,concur.tva.gov,"Filter,Redirect"
-Tennessee Valley Authority,,connect.tva.gov,"Filter,Redirect,Status Code"
+Tennessee Valley Authority,,connect.tva.gov,Filter
 Tennessee Valley Authority,,connection.tva.gov,"Filter,Redirect,Status Code"
 Tennessee Valley Authority,,connections.tva.gov,"Filter,Redirect,Status Code"
 Tennessee Valley Authority,,coo.tva.gov,"Filter,Redirect"
@@ -23806,13 +23797,13 @@ Tennessee Valley Authority,,medgate.tva.gov,Filter
 Tennessee Valley Authority,,mfa.tva.gov,"Filter,Redirect,Status Code"
 Tennessee Valley Authority,,microsoft365.tva.gov,"Filter,Redirect"
 Tennessee Valley Authority,,mobile.tva.gov,"Filter,Redirect"
-Tennessee Valley Authority,,msauth.tva.gov,"Filter,Redirect"
+Tennessee Valley Authority,,msauth.tva.gov,Filter
 Tennessee Valley Authority,,msteams.tva.gov,"Filter,Redirect"
 Tennessee Valley Authority,,mycitrix.tva.gov,Filter
 Tennessee Valley Authority,,mypower.tva.gov,Filter
 Tennessee Valley Authority,,mypowera.tva.gov,"Filter,Redirect"
 Tennessee Valley Authority,,oe.tva.gov,"Filter,Redirect"
-Tennessee Valley Authority,,oea.tva.gov,Filter
+Tennessee Valley Authority,,oea.tva.gov,"Filter,Redirect"
 Tennessee Valley Authority,,oem.tva.gov,Filter
 Tennessee Valley Authority,,oer.tva.gov,"Filter,Redirect"
 Tennessee Valley Authority,,office.tva.gov,"Filter,Redirect"
@@ -23859,6 +23850,7 @@ Tennessee Valley Authority,,todaya.tva.gov,"Filter,Redirect"
 Tennessee Valley Authority,,training.tva.gov,"Filter,Redirect"
 Tennessee Valley Authority,,tva.gov,"Filter,Redirect,Status Code"
 Tennessee Valley Authority,,tvaoig.gov,Filter
+Tennessee Valley Authority,,tvaoigmfst1.tvaoig.gov,Filter
 Tennessee Valley Authority,,tvaoigvcse.tvaoig.gov,Filter
 Tennessee Valley Authority,,tvaregulatory.tva.gov,Filter
 Tennessee Valley Authority,,uaaa.tva.gov,Filter
@@ -23883,7 +23875,7 @@ U.S. Interagency Council on Homelessness,United States Interagency Council on Ho
 U.S. Interagency Council on Homelessness,United States Interagency Council on Homelessness,ich.gov,"Filter,Status Code"
 U.S. Interagency Council on Homelessness,United States Interagency Council on Homelessness,usich.gov,Filter
 U.S. Nuclear Waste Technical Review Board,Nuclear Waste Technical Review Board,nwtrb.gov,Filter
-United States AbilityOne Commission,Committee for Purchase From People Who Are Blind or Severely Disabled,abilityone.gov,Filter
+United States AbilityOne Commission,Committee for Purchase From People Who Are Blind or Severely Disabled,abilityone.gov,"Filter,Status Code"
 United States AbilityOne Commission,Committee for Purchase From People Who Are Blind or Severely Disabled,jwod.gov,"Filter,Status Code"
 United States AbilityOne Commission,Committee for Purchase From People Who Are Blind or Severely Disabled,pl.abilityone.gov,Filter
 United States AbilityOne Commission,Committee for Purchase From People Who Are Blind or Severely Disabled,plims.abilityone.gov,Filter
@@ -23937,7 +23929,7 @@ United States Postal Service,,dbservicessm.usps.gov,"Filter,Status Code"
 United States Postal Service,,eaganras.usps.gov,Filter
 United States Postal Service,,ehome.uspis.gov,Filter
 United States Postal Service,,elra-ext.usps.gov,Filter
-United States Postal Service,,enterpriseregistration.uspsoig.gov,Status Code
+United States Postal Service,,enterpriseregistration.uspsoig.gov,"Filter,Status Code"
 United States Postal Service,,eopf.usps.gov,"Filter,Redirect"
 United States Postal Service,,epf-cat.usps.gov,Filter
 United States Postal Service,,epf.usps.gov,Filter
